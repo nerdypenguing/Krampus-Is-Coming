@@ -1,0 +1,1639 @@
+[F:566] === FRAME START | Pos: 0.400000, 27.800000 | VelInput: 0.0000 ===
+[F:566] [Corners] BottomLeft X: -0.324896
+[F:566] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:566] [ResolveH] Ray 0 MISS. Origin: 1.101107
+[F:566] [Final] MovePos: 0.400000
+[F:567] === FRAME START | Pos: 0.400000, 27.792510 | VelInput: 0.0043 ===
+[F:567] [Corners] BottomLeft X: -0.324896
+[F:567] [ResolveH] InputVel: 0.004306 | Dir: 1 | RayLen: 0.030000
+[F:567] [ResolveH] Ray 0 MISS. Origin: 1.101107
+[F:567] [Final] MovePos: 0.404306
+[F:568] === FRAME START | Pos: 0.404306, 27.777520 | VelInput: 0.0084 ===
+[F:568] [Corners] BottomLeft X: -0.320591
+[F:568] [ResolveH] InputVel: 0.008433 | Dir: 1 | RayLen: 0.030000
+[F:568] [ResolveH] Ray 0 MISS. Origin: 1.105412
+[F:568] [Final] MovePos: 0.412738
+[F:569] === FRAME START | Pos: 0.412738, 27.755040 | VelInput: 0.0081 ===
+[F:569] [Corners] BottomLeft X: -0.312158
+[F:569] [ResolveH] InputVel: 0.008083 | Dir: 1 | RayLen: 0.030000
+[F:569] [ResolveH] Ray 0 MISS. Origin: 1.113845
+[F:569] [Final] MovePos: 0.420821
+[F:570] === FRAME START | Pos: 0.420821, 27.725060 | VelInput: 0.0077 ===
+[F:570] [Corners] BottomLeft X: -0.304075
+[F:570] [ResolveH] InputVel: 0.007747 | Dir: 1 | RayLen: 0.030000
+[F:570] [ResolveH] Ray 0 MISS. Origin: 1.121928
+[F:570] [Final] MovePos: 0.428568
+[F:571] === FRAME START | Pos: 0.428568, 27.687600 | VelInput: 0.0074 ===
+[F:571] [Corners] BottomLeft X: -0.296328
+[F:571] [ResolveH] InputVel: 0.007426 | Dir: 1 | RayLen: 0.030000
+[F:571] [ResolveH] Ray 0 MISS. Origin: 1.129675
+[F:571] [Final] MovePos: 0.435994
+[F:572] === FRAME START | Pos: 0.435994, 27.642630 | VelInput: 0.0071 ===
+[F:572] [Corners] BottomLeft X: -0.288903
+[F:572] [ResolveH] InputVel: 0.007118 | Dir: 1 | RayLen: 0.030000
+[F:572] [ResolveH] Ray 0 MISS. Origin: 1.137100
+[F:572] [Final] MovePos: 0.443111
+[F:573] === FRAME START | Pos: 0.443111, 27.590180 | VelInput: 0.0068 ===
+[F:573] [Corners] BottomLeft X: -0.281785
+[F:573] [ResolveH] InputVel: 0.006822 | Dir: 1 | RayLen: 0.030000
+[F:573] [ResolveH] Ray 0 MISS. Origin: 1.144218
+[F:573] [Final] MovePos: 0.449933
+[F:574] === FRAME START | Pos: 0.449933, 27.530230 | VelInput: 0.0065 ===
+[F:574] [Corners] BottomLeft X: -0.274963
+[F:574] [ResolveH] InputVel: 0.006539 | Dir: 1 | RayLen: 0.030000
+[F:574] [ResolveH] Ray 0 MISS. Origin: 1.151040
+[F:574] [Final] MovePos: 0.456472
+[F:575] === FRAME START | Pos: 0.456472, 27.462790 | VelInput: 0.0063 ===
+[F:575] [Corners] BottomLeft X: -0.268424
+[F:575] [ResolveH] InputVel: 0.006268 | Dir: 1 | RayLen: 0.030000
+[F:575] [ResolveH] Ray 0 MISS. Origin: 1.157579
+[F:575] [Final] MovePos: 0.462740
+[F:576] === FRAME START | Pos: 0.462740, 27.387850 | VelInput: 0.0060 ===
+[F:576] [Corners] BottomLeft X: -0.262156
+[F:576] [ResolveH] InputVel: 0.006008 | Dir: 1 | RayLen: 0.030000
+[F:576] [ResolveH] Ray 0 MISS. Origin: 1.163847
+[F:576] [Final] MovePos: 0.468748
+[F:577] === FRAME START | Pos: 0.468748, 27.305430 | VelInput: 0.0058 ===
+[F:577] [Corners] BottomLeft X: -0.256149
+[F:577] [ResolveH] InputVel: 0.005758 | Dir: 1 | RayLen: 0.030000
+[F:577] [ResolveH] Ray 0 MISS. Origin: 1.169854
+[F:577] [Final] MovePos: 0.474506
+[F:578] === FRAME START | Pos: 0.474506, 27.215500 | VelInput: 0.0055 ===
+[F:578] [Corners] BottomLeft X: -0.250391
+[F:578] [ResolveH] InputVel: 0.005519 | Dir: 1 | RayLen: 0.030000
+[F:578] [ResolveH] Ray 0 MISS. Origin: 1.175612
+[F:578] [Final] MovePos: 0.480025
+[F:579] === FRAME START | Pos: 0.480025, 27.118090 | VelInput: 0.0053 ===
+[F:579] [Corners] BottomLeft X: -0.244871
+[F:579] [ResolveH] InputVel: 0.005290 | Dir: 1 | RayLen: 0.030000
+[F:579] [ResolveH] Ray 0 MISS. Origin: 1.181132
+[F:579] [Final] MovePos: 0.485315
+[F:580] === FRAME START | Pos: 0.485315, 27.013180 | VelInput: 0.0051 ===
+[F:580] [Corners] BottomLeft X: -0.239581
+[F:580] [ResolveH] InputVel: 0.005071 | Dir: 1 | RayLen: 0.030000
+[F:580] [ResolveH] Ray 0 MISS. Origin: 1.186422
+[F:580] [Final] MovePos: 0.490386
+[F:581] === FRAME START | Pos: 0.490386, 26.900770 | VelInput: 0.0049 ===
+[F:581] [Corners] BottomLeft X: -0.234510
+[F:581] [ResolveH] InputVel: 0.004860 | Dir: 1 | RayLen: 0.030000
+[F:581] [ResolveH] Ray 0 MISS. Origin: 1.191493
+[F:581] [Final] MovePos: 0.495246
+[F:582] === FRAME START | Pos: 0.495246, 26.780880 | VelInput: 0.0047 ===
+[F:582] [Corners] BottomLeft X: -0.229650
+[F:582] [ResolveH] InputVel: 0.004659 | Dir: 1 | RayLen: 0.030000
+[F:582] [ResolveH] Ray 0 MISS. Origin: 1.196353
+[F:582] [Final] MovePos: 0.499905
+[F:583] === FRAME START | Pos: 0.499905, 26.653490 | VelInput: 0.0045 ===
+[F:583] [Corners] BottomLeft X: -0.224992
+[F:583] [ResolveH] InputVel: 0.004465 | Dir: 1 | RayLen: 0.030000
+[F:583] [ResolveH] Ray 0 MISS. Origin: 1.201011
+[F:583] [Final] MovePos: 0.504370
+[F:584] === FRAME START | Pos: 0.504370, 26.518600 | VelInput: 0.0043 ===
+[F:584] [Corners] BottomLeft X: -0.220527
+[F:584] [ResolveH] InputVel: 0.004280 | Dir: 1 | RayLen: 0.030000
+[F:584] [ResolveH] Ray 0 MISS. Origin: 1.205477
+[F:584] [Final] MovePos: 0.508650
+[F:585] === FRAME START | Pos: 0.508650, 26.376230 | VelInput: 0.0041 ===
+[F:585] [Corners] BottomLeft X: -0.216247
+[F:585] [ResolveH] InputVel: 0.004102 | Dir: 1 | RayLen: 0.030000
+[F:585] [ResolveH] Ray 0 MISS. Origin: 1.209756
+[F:585] [Final] MovePos: 0.512752
+[F:586] === FRAME START | Pos: 0.512752, 26.226360 | VelInput: 0.0039 ===
+[F:586] [Corners] BottomLeft X: -0.212144
+[F:586] [ResolveH] InputVel: 0.003932 | Dir: 1 | RayLen: 0.030000
+[F:586] [ResolveH] Ray 0 MISS. Origin: 1.213859
+[F:586] [Final] MovePos: 0.516684
+[F:587] === FRAME START | Pos: 0.516684, 26.068990 | VelInput: 0.0038 ===
+[F:587] [Corners] BottomLeft X: -0.208212
+[F:587] [ResolveH] InputVel: 0.003769 | Dir: 1 | RayLen: 0.030000
+[F:587] [ResolveH] Ray 0 MISS. Origin: 1.217791
+[F:587] [Final] MovePos: 0.520453
+[F:588] === FRAME START | Pos: 0.520453, 25.904130 | VelInput: 0.0036 ===
+[F:588] [Corners] BottomLeft X: -0.204443
+[F:588] [ResolveH] InputVel: 0.003612 | Dir: 1 | RayLen: 0.030000
+[F:588] [ResolveH] Ray 0 MISS. Origin: 1.221560
+[F:588] [Final] MovePos: 0.524065
+[F:589] === FRAME START | Pos: 0.524065, 25.731780 | VelInput: 0.0035 ===
+[F:589] [Corners] BottomLeft X: -0.200831
+[F:589] [ResolveH] InputVel: 0.003463 | Dir: 1 | RayLen: 0.030000
+[F:589] [ResolveH] Ray 0 MISS. Origin: 1.225172
+[F:589] [Final] MovePos: 0.527528
+[F:590] === FRAME START | Pos: 0.527528, 25.551940 | VelInput: 0.0033 ===
+[F:590] [Corners] BottomLeft X: -0.197368
+[F:590] [ResolveH] InputVel: 0.003319 | Dir: 1 | RayLen: 0.030000
+[F:590] [ResolveH] Ray 0 MISS. Origin: 1.228635
+[F:590] [Final] MovePos: 0.530847
+[F:591] === FRAME START | Pos: 0.530847, 25.375490 | VelInput: 0.0028 ===
+[F:591] [Platform] Raw Move: -0.166000
+[F:591] [Guard] CLEAR. Cast Origin: 0.518952 Size: 1.4260 Dist: 0.1810
+[F:591] [Post-Plat] RB Pos: 0.364847 | Bounds Center: 0.352952
+[F:591] [Corners] BottomLeft X: -0.360049
+[F:591] [ResolveH] InputVel: 0.002768 | Dir: 1 | RayLen: 0.030000
+[F:591] [ResolveH] Ray 0 MISS. Origin: 1.065954
+[F:591] [Final] MovePos: 0.367615
+[F:592] === FRAME START | Pos: 0.367615, 25.375490 | VelInput: 0.0023 ===
+[F:592] [Platform] Raw Move: -0.166000
+[F:592] [Guard] CLEAR. Cast Origin: 0.355720 Size: 1.4260 Dist: 0.1810
+[F:592] [Post-Plat] RB Pos: 0.201615 | Bounds Center: 0.189720
+[F:592] [Corners] BottomLeft X: -0.523281
+[F:592] [ResolveH] InputVel: 0.002308 | Dir: 1 | RayLen: 0.030000
+[F:592] [ResolveH] Ray 0 MISS. Origin: 0.902722
+[F:592] [Final] MovePos: 0.203923
+[F:593] === FRAME START | Pos: 0.203923, 25.375490 | VelInput: 0.0019 ===
+[F:593] [Platform] Raw Move: -0.166000
+[F:593] [Guard] CLEAR. Cast Origin: 0.192029 Size: 1.4260 Dist: 0.1810
+[F:593] [Post-Plat] RB Pos: 0.037924 | Bounds Center: 0.026029
+[F:593] [Corners] BottomLeft X: -0.686973
+[F:593] [ResolveH] InputVel: 0.001925 | Dir: 1 | RayLen: 0.030000
+[F:593] [ResolveH] Ray 0 MISS. Origin: 0.739030
+[F:593] [Final] MovePos: 0.039849
+[F:594] === FRAME START | Pos: 0.039849, 25.375490 | VelInput: 0.0016 ===
+[F:594] [Platform] Raw Move: -0.166000
+[F:594] [Guard] CLEAR. Cast Origin: 0.027954 Size: 1.4260 Dist: 0.1810
+[F:594] [Post-Plat] RB Pos: -0.126151 | Bounds Center: -0.138046
+[F:594] [Corners] BottomLeft X: -0.851047
+[F:594] [ResolveH] InputVel: 0.001606 | Dir: 1 | RayLen: 0.030000
+[F:594] [ResolveH] Ray 0 MISS. Origin: 0.574956
+[F:594] [Final] MovePos: -0.124546
+[F:595] === FRAME START | Pos: -0.124546, 25.375490 | VelInput: 0.0013 ===
+[F:595] [Platform] Raw Move: -0.166000
+[F:595] [Guard] CLEAR. Cast Origin: -0.136440 Size: 1.4260 Dist: 0.1810
+[F:595] [Post-Plat] RB Pos: -0.290545 | Bounds Center: -0.302440
+[F:595] [Corners] BottomLeft X: -1.015442
+[F:595] [ResolveH] InputVel: 0.001339 | Dir: 1 | RayLen: 0.030000
+[F:595] [ResolveH] Ray 0 MISS. Origin: 0.410561
+[F:595] [Final] MovePos: -0.289206
+[F:596] === FRAME START | Pos: -0.289206, 25.375490 | VelInput: 0.0011 ===
+[F:596] [Platform] Raw Move: -0.166000
+[F:596] [Guard] CLEAR. Cast Origin: -0.301101 Size: 1.4260 Dist: 0.1810
+[F:596] [Post-Plat] RB Pos: -0.455206 | Bounds Center: -0.467101
+[F:596] [Corners] BottomLeft X: -1.180102
+[F:596] [ResolveH] InputVel: 0.001117 | Dir: 1 | RayLen: 0.030000
+[F:596] [ResolveH] Ray 0 MISS. Origin: 0.245901
+[F:596] [Final] MovePos: -0.454089
+[F:597] === FRAME START | Pos: -0.454089, 25.375490 | VelInput: 0.0009 ===
+[F:597] [Platform] Raw Move: -0.166000
+[F:597] [Guard] CLEAR. Cast Origin: -0.465984 Size: 1.4260 Dist: 0.1810
+[F:597] [Post-Plat] RB Pos: -0.620089 | Bounds Center: -0.631984
+[F:597] [Corners] BottomLeft X: -1.344985
+[F:597] [ResolveH] InputVel: 0.000931 | Dir: 1 | RayLen: 0.030000
+[F:597] [ResolveH] Ray 0 MISS. Origin: 0.081018
+[F:597] [Final] MovePos: -0.619158
+[F:598] === FRAME START | Pos: -0.619158, 25.375490 | VelInput: 0.0008 ===
+[F:598] [Platform] Raw Move: -0.166000
+[F:598] [Guard] CLEAR. Cast Origin: -0.631052 Size: 1.4260 Dist: 0.1810
+[F:598] [Post-Plat] RB Pos: -0.785158 | Bounds Center: -0.797052
+[F:598] [Corners] BottomLeft X: -1.510054
+[F:598] [ResolveH] InputVel: 0.000777 | Dir: 1 | RayLen: 0.030000
+[F:598] [ResolveH] Ray 0 MISS. Origin: -0.084051
+[F:598] [Final] MovePos: -0.784381
+[F:599] === FRAME START | Pos: -0.784381, 25.375490 | VelInput: 0.0006 ===
+[F:599] [Platform] Raw Move: -0.166000
+[F:599] [Guard] CLEAR. Cast Origin: -0.796276 Size: 1.4260 Dist: 0.1810
+[F:599] [Post-Plat] RB Pos: -0.950381 | Bounds Center: -0.962275
+[F:599] [Corners] BottomLeft X: -1.675277
+[F:599] [ResolveH] InputVel: 0.000648 | Dir: 1 | RayLen: 0.030000
+[F:599] [ResolveH] Ray 0 MISS. Origin: -0.249274
+[F:599] [Final] MovePos: -0.949733
+[F:600] === FRAME START | Pos: -0.949733, 25.375490 | VelInput: 0.0005 ===
+[F:600] [Platform] Raw Move: -0.166000
+[F:600] [Guard] CLEAR. Cast Origin: -0.961627 Size: 1.4260 Dist: 0.1810
+[F:600] [Post-Plat] RB Pos: -1.115733 | Bounds Center: -1.127627
+[F:600] [Corners] BottomLeft X: -1.840629
+[F:600] [ResolveH] InputVel: 0.000540 | Dir: 1 | RayLen: 0.030000
+[F:600] [ResolveH] Ray 0 MISS. Origin: -0.414626
+[F:600] [Final] MovePos: -1.115192
+[F:601] === FRAME START | Pos: -1.115192, 25.375490 | VelInput: 0.0005 ===
+[F:601] [Platform] Raw Move: -0.166000
+[F:601] [Guard] CLEAR. Cast Origin: -1.127087 Size: 1.4260 Dist: 0.1810
+[F:601] [Post-Plat] RB Pos: -1.281192 | Bounds Center: -1.293087
+[F:601] [Corners] BottomLeft X: -2.006088
+[F:601] [ResolveH] InputVel: 0.000451 | Dir: 1 | RayLen: 0.030000
+[F:601] [ResolveH] Ray 0 MISS. Origin: -0.580085
+[F:601] [Final] MovePos: -1.280742
+[F:602] === FRAME START | Pos: -1.280742, 25.375490 | VelInput: 0.0004 ===
+[F:602] [Platform] Raw Move: -0.166000
+[F:602] [Guard] CLEAR. Cast Origin: -1.292636 Size: 1.4260 Dist: 0.1810
+[F:602] [Post-Plat] RB Pos: -1.446741 | Bounds Center: -1.458636
+[F:602] [Corners] BottomLeft X: -2.171638
+[F:602] [ResolveH] InputVel: 0.000376 | Dir: 1 | RayLen: 0.030000
+[F:602] [ResolveH] Ray 0 MISS. Origin: -0.745635
+[F:602] [Final] MovePos: -1.446366
+[F:603] === FRAME START | Pos: -1.446366, 25.375490 | VelInput: 0.0003 ===
+[F:603] [Platform] Raw Move: -0.166000
+[F:603] [Guard] CLEAR. Cast Origin: -1.458260 Size: 1.4260 Dist: 0.1810
+[F:603] [Post-Plat] RB Pos: -1.612365 | Bounds Center: -1.624260
+[F:603] [Corners] BottomLeft X: -2.337262
+[F:603] [ResolveH] InputVel: 0.000313 | Dir: 1 | RayLen: 0.030000
+[F:603] [ResolveH] Ray 0 MISS. Origin: -0.911259
+[F:603] [Final] MovePos: -1.612052
+[F:604] === FRAME START | Pos: -1.612052, 25.375490 | VelInput: 0.0003 ===
+[F:604] [Platform] Raw Move: -0.166000
+[F:604] [Guard] CLEAR. Cast Origin: -1.623947 Size: 1.4260 Dist: 0.1810
+[F:604] [Post-Plat] RB Pos: -1.778052 | Bounds Center: -1.789947
+[F:604] [Corners] BottomLeft X: -2.502948
+[F:604] [ResolveH] InputVel: 0.000261 | Dir: 1 | RayLen: 0.030000
+[F:604] [ResolveH] Ray 0 MISS. Origin: -1.076945
+[F:604] [Final] MovePos: -1.777791
+[F:605] === FRAME START | Pos: -1.777791, 25.375490 | VelInput: 0.0002 ===
+[F:605] [Platform] Raw Move: -0.166000
+[F:605] [Guard] CLEAR. Cast Origin: -1.789685 Size: 1.4260 Dist: 0.1810
+[F:605] [Post-Plat] RB Pos: -1.943790 | Bounds Center: -1.955685
+[F:605] [Corners] BottomLeft X: -2.668687
+[F:605] [ResolveH] InputVel: 0.000218 | Dir: 1 | RayLen: 0.030000
+[F:605] [ResolveH] Ray 0 MISS. Origin: -1.242684
+[F:605] [Final] MovePos: -1.943572
+[F:606] === FRAME START | Pos: -1.943572, 25.375490 | VelInput: 0.0002 ===
+[F:606] [Platform] Raw Move: -0.166000
+[F:606] [Guard] CLEAR. Cast Origin: -1.955467 Size: 1.4260 Dist: 0.1810
+[F:606] [Post-Plat] RB Pos: -2.109572 | Bounds Center: -2.121467
+[F:606] [Corners] BottomLeft X: -2.834468
+[F:606] [ResolveH] InputVel: 0.000182 | Dir: 1 | RayLen: 0.030000
+[F:606] [ResolveH] Ray 0 MISS. Origin: -1.408465
+[F:606] [Final] MovePos: -2.109390
+[F:607] === FRAME START | Pos: -2.109390, 25.375490 | VelInput: 0.0002 ===
+[F:607] [Platform] Raw Move: -0.166000
+[F:607] [Guard] CLEAR. Cast Origin: -2.121285 Size: 1.4260 Dist: 0.1810
+[F:607] [Post-Plat] RB Pos: -2.275390 | Bounds Center: -2.287285
+[F:607] [Corners] BottomLeft X: -3.000286
+[F:607] [ResolveH] InputVel: 0.000152 | Dir: 1 | RayLen: 0.030000
+[F:607] [ResolveH] Ray 0 MISS. Origin: -1.574283
+[F:607] [Final] MovePos: -2.275239
+[F:608] === FRAME START | Pos: -2.275239, 25.375490 | VelInput: 0.0001 ===
+[F:608] [Platform] Raw Move: -0.166000
+[F:608] [Guard] CLEAR. Cast Origin: -2.287133 Size: 1.4260 Dist: 0.1810
+[F:608] [Post-Plat] RB Pos: -2.441238 | Bounds Center: -2.453133
+[F:608] [Corners] BottomLeft X: -3.166135
+[F:608] [ResolveH] InputVel: 0.000126 | Dir: 1 | RayLen: 0.030000
+[F:608] [ResolveH] Ray 0 MISS. Origin: -1.740132
+[F:608] [Final] MovePos: -2.441112
+[F:609] === FRAME START | Pos: -2.441112, 25.375490 | VelInput: 0.0001 ===
+[F:609] [Platform] Raw Move: -0.166000
+[F:609] [Guard] CLEAR. Cast Origin: -2.453007 Size: 1.4260 Dist: 0.1810
+[F:609] [Post-Plat] RB Pos: -2.607112 | Bounds Center: -2.619007
+[F:609] [Corners] BottomLeft X: -3.332008
+[F:609] [ResolveH] InputVel: 0.000105 | Dir: 1 | RayLen: 0.030000
+[F:609] [ResolveH] Ray 0 MISS. Origin: -1.906005
+[F:609] [Final] MovePos: -2.607007
+[F:610] === FRAME START | Pos: -2.607007, 25.375490 | VelInput: 0.0001 ===
+[F:610] [Platform] Raw Move: -0.166000
+[F:610] [Guard] CLEAR. Cast Origin: -2.618901 Size: 1.4260 Dist: 0.1810
+[F:610] [Post-Plat] RB Pos: -2.773006 | Bounds Center: -2.784901
+[F:610] [Corners] BottomLeft X: -3.497903
+[F:610] [ResolveH] InputVel: 0.000088 | Dir: 1 | RayLen: 0.030000
+[F:610] [ResolveH] Ray 0 MISS. Origin: -2.071899
+[F:610] [Final] MovePos: -2.772918
+[F:611] === FRAME START | Pos: -2.772918, 25.375490 | VelInput: 0.0000 ===
+[F:611] [Platform] Raw Move: -0.166000
+[F:611] [Guard] CLEAR. Cast Origin: -2.784813 Size: 1.4260 Dist: 0.1810
+[F:611] [Post-Plat] RB Pos: -2.938918 | Bounds Center: -2.950813
+[F:611] [Corners] BottomLeft X: -3.663815
+[F:611] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:611] [ResolveH] Ray 0 MISS. Origin: -2.237812
+[F:611] [Final] MovePos: -2.938918
+[F:612] === FRAME START | Pos: -2.938918, 25.375490 | VelInput: 0.0000 ===
+[F:612] [Platform] Raw Move: -0.166000
+[F:612] [Guard] CLEAR. Cast Origin: -2.950813 Size: 1.4260 Dist: 0.1810
+[F:612] [Post-Plat] RB Pos: -3.104918 | Bounds Center: -3.116813
+[F:612] [Corners] BottomLeft X: -3.829814
+[F:612] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:612] [ResolveH] Ray 0 MISS. Origin: -2.403811
+[F:612] [Final] MovePos: -3.104918
+[F:613] === FRAME START | Pos: -3.104918, 25.375490 | VelInput: 0.0000 ===
+[F:613] [Platform] Raw Move: -0.166000
+[F:613] [Guard] CLEAR. Cast Origin: -3.116813 Size: 1.4260 Dist: 0.1810
+[F:613] [Post-Plat] RB Pos: -3.270918 | Bounds Center: -3.282813
+[F:613] [Corners] BottomLeft X: -3.995814
+[F:613] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:613] [ResolveH] Ray 0 MISS. Origin: -2.569811
+[F:613] [Final] MovePos: -3.270918
+[F:614] === FRAME START | Pos: -3.270918, 25.375490 | VelInput: 0.0000 ===
+[F:614] [Platform] Raw Move: -0.166000
+[F:614] [Guard] CLEAR. Cast Origin: -3.282813 Size: 1.4260 Dist: 0.1810
+[F:614] [Post-Plat] RB Pos: -3.436918 | Bounds Center: -3.448813
+[F:614] [Corners] BottomLeft X: -4.161814
+[F:614] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:614] [ResolveH] Ray 0 MISS. Origin: -2.735811
+[F:614] [Final] MovePos: -3.436918
+[F:615] === FRAME START | Pos: -3.436918, 25.375490 | VelInput: 0.0000 ===
+[F:615] [Platform] Raw Move: -0.166000
+[F:615] [Guard] CLEAR. Cast Origin: -3.448813 Size: 1.4260 Dist: 0.1810
+[F:615] [Post-Plat] RB Pos: -3.602918 | Bounds Center: -3.614813
+[F:615] [Corners] BottomLeft X: -4.327814
+[F:615] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:615] [ResolveH] Ray 0 MISS. Origin: -2.901811
+[F:615] [Final] MovePos: -3.602918
+[F:616] === FRAME START | Pos: -3.602918, 25.375490 | VelInput: 0.0000 ===
+[F:616] [Platform] Raw Move: -0.166000
+[F:616] [Guard] CLEAR. Cast Origin: -3.614813 Size: 1.4260 Dist: 0.1810
+[F:616] [Post-Plat] RB Pos: -3.768918 | Bounds Center: -3.780813
+[F:616] [Corners] BottomLeft X: -4.493814
+[F:616] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:616] [ResolveH] Ray 0 MISS. Origin: -3.067811
+[F:616] [Final] MovePos: -3.768918
+[F:617] === FRAME START | Pos: -3.768918, 25.375490 | VelInput: 0.0000 ===
+[F:617] [Platform] Raw Move: -0.166000
+[F:617] [Guard] CLEAR. Cast Origin: -3.780813 Size: 1.4260 Dist: 0.1810
+[F:617] [Post-Plat] RB Pos: -3.934918 | Bounds Center: -3.946812
+[F:617] [Corners] BottomLeft X: -4.659814
+[F:617] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:617] [ResolveH] Ray 0 MISS. Origin: -3.233811
+[F:617] [Final] MovePos: -3.934918
+[F:618] === FRAME START | Pos: -3.934918, 25.375490 | VelInput: 0.0000 ===
+[F:618] [Platform] Raw Move: -0.166000
+[F:618] [Guard] CLEAR. Cast Origin: -3.946812 Size: 1.4260 Dist: 0.1810
+[F:618] [Post-Plat] RB Pos: -4.100917 | Bounds Center: -4.112812
+[F:618] [Corners] BottomLeft X: -4.825814
+[F:618] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:618] [ResolveH] Ray 0 MISS. Origin: -3.399810
+[F:618] [Final] MovePos: -4.100917
+[F:619] === FRAME START | Pos: -4.100917, 25.375490 | VelInput: 0.0000 ===
+[F:619] [Platform] Raw Move: -0.166000
+[F:619] [Guard] CLEAR. Cast Origin: -4.112812 Size: 1.4260 Dist: 0.1810
+[F:619] [Post-Plat] RB Pos: -4.266917 | Bounds Center: -4.278812
+[F:619] [Corners] BottomLeft X: -4.991814
+[F:619] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:619] [ResolveH] Ray 0 MISS. Origin: -3.565810
+[F:619] [Final] MovePos: -4.266917
+[F:620] === FRAME START | Pos: -4.266917, 25.375490 | VelInput: 0.0000 ===
+[F:620] [Platform] Raw Move: -0.166000
+[F:620] [Guard] CLEAR. Cast Origin: -4.278812 Size: 1.4260 Dist: 0.1810
+[F:620] [Post-Plat] RB Pos: -4.432917 | Bounds Center: -4.444812
+[F:620] [Corners] BottomLeft X: -5.157814
+[F:620] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:620] [ResolveH] Ray 0 MISS. Origin: -3.731810
+[F:620] [Final] MovePos: -4.432917
+[F:621] === FRAME START | Pos: -4.432917, 25.375490 | VelInput: 0.0000 ===
+[F:621] [Platform] Raw Move: -0.166000
+[F:621] [Guard] CLEAR. Cast Origin: -4.444812 Size: 1.4260 Dist: 0.1810
+[F:621] [Post-Plat] RB Pos: -4.598917 | Bounds Center: -4.610812
+[F:621] [Corners] BottomLeft X: -5.323813
+[F:621] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:621] [ResolveH] Ray 0 MISS. Origin: -3.897810
+[F:621] [Final] MovePos: -4.598917
+[F:622] === FRAME START | Pos: -4.598917, 25.375490 | VelInput: 0.0000 ===
+[F:622] [Platform] Raw Move: -0.166000
+[F:622] [Guard] CLEAR. Cast Origin: -4.610812 Size: 1.4260 Dist: 0.1810
+[F:622] [Post-Plat] RB Pos: -4.764917 | Bounds Center: -4.776812
+[F:622] [Corners] BottomLeft X: -5.489813
+[F:622] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:622] [ResolveH] Ray 0 MISS. Origin: -4.063810
+[F:622] [Final] MovePos: -4.764917
+[F:623] === FRAME START | Pos: -4.764917, 25.375490 | VelInput: 0.0000 ===
+[F:623] [Platform] Raw Move: -0.166000
+[F:623] [Guard] CLEAR. Cast Origin: -4.776812 Size: 1.4260 Dist: 0.1810
+[F:623] [Post-Plat] RB Pos: -4.930917 | Bounds Center: -4.942811
+[F:623] [Corners] BottomLeft X: -5.655813
+[F:623] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:623] [ResolveH] Ray 0 MISS. Origin: -4.229810
+[F:623] [Final] MovePos: -4.930917
+[F:624] === FRAME START | Pos: -4.930917, 25.375490 | VelInput: 0.0000 ===
+[F:624] [Platform] Raw Move: -0.166000
+[F:624] [Guard] CLEAR. Cast Origin: -4.942811 Size: 1.4260 Dist: 0.1810
+[F:624] [Post-Plat] RB Pos: -5.096917 | Bounds Center: -5.108811
+[F:624] [Corners] BottomLeft X: -5.821813
+[F:624] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:624] [ResolveH] Ray 0 MISS. Origin: -4.395810
+[F:624] [Final] MovePos: -5.096917
+[F:625] === FRAME START | Pos: -5.096917, 25.375490 | VelInput: 0.0000 ===
+[F:625] [Platform] Raw Move: -0.166000
+[F:625] [Guard] CLEAR. Cast Origin: -5.108811 Size: 1.4260 Dist: 0.1810
+[F:625] [Post-Plat] RB Pos: -5.262917 | Bounds Center: -5.274811
+[F:625] [Corners] BottomLeft X: -5.987813
+[F:625] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:625] [ResolveH] Ray 0 MISS. Origin: -4.561810
+[F:625] [Final] MovePos: -5.262917
+[F:626] === FRAME START | Pos: -5.262917, 25.375490 | VelInput: 0.0000 ===
+[F:626] [Platform] Raw Move: -0.166000
+[F:626] [Guard] CLEAR. Cast Origin: -5.274811 Size: 1.4260 Dist: 0.1810
+[F:626] [Post-Plat] RB Pos: -5.428916 | Bounds Center: -5.440811
+[F:626] [Corners] BottomLeft X: -6.153813
+[F:626] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:626] [ResolveH] Ray 0 MISS. Origin: -4.727809
+[F:626] [Final] MovePos: -5.428916
+[F:627] === FRAME START | Pos: -5.428916, 25.375490 | VelInput: 0.0000 ===
+[F:627] [Platform] Raw Move: -0.166000
+[F:627] [Guard] CLEAR. Cast Origin: -5.440811 Size: 1.4260 Dist: 0.1810
+[F:627] [Post-Plat] RB Pos: -5.594916 | Bounds Center: -5.606811
+[F:627] [Corners] BottomLeft X: -6.319813
+[F:627] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:627] [ResolveH] Ray 0 MISS. Origin: -4.893809
+[F:627] [Final] MovePos: -5.594916
+[F:628] === FRAME START | Pos: -5.594916, 25.375490 | VelInput: 0.0000 ===
+[F:628] [Platform] Raw Move: -0.166000
+[F:628] [Guard] CLEAR. Cast Origin: -5.606811 Size: 1.4260 Dist: 0.1810
+[F:628] [Post-Plat] RB Pos: -5.760916 | Bounds Center: -5.772811
+[F:628] [Corners] BottomLeft X: -6.485813
+[F:628] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:628] [ResolveH] Ray 0 MISS. Origin: -5.059809
+[F:628] [Final] MovePos: -5.760916
+[F:629] === FRAME START | Pos: -5.760916, 25.375490 | VelInput: 0.0000 ===
+[F:629] [Platform] Raw Move: -0.166000
+[F:629] [Guard] CLEAR. Cast Origin: -5.772811 Size: 1.4260 Dist: 0.1810
+[F:629] [Post-Plat] RB Pos: -5.926916 | Bounds Center: -5.938811
+[F:629] [Corners] BottomLeft X: -6.651813
+[F:629] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:629] [ResolveH] Ray 0 MISS. Origin: -5.225809
+[F:629] [Final] MovePos: -5.926916
+[F:630] === FRAME START | Pos: -5.926916, 25.375490 | VelInput: 0.0000 ===
+[F:630] [Platform] Raw Move: -0.166000
+[F:630] [Guard] CLEAR. Cast Origin: -5.938811 Size: 1.4260 Dist: 0.1810
+[F:630] [Post-Plat] RB Pos: -6.092916 | Bounds Center: -6.104811
+[F:630] [Corners] BottomLeft X: -6.817812
+[F:630] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:630] [ResolveH] Ray 0 MISS. Origin: -5.391809
+[F:630] [Final] MovePos: -6.092916
+[F:631] === FRAME START | Pos: -6.092916, 25.375490 | VelInput: 0.0000 ===
+[F:631] [Platform] Raw Move: -0.166000
+[F:631] [Guard] CLEAR. Cast Origin: -6.104811 Size: 1.4260 Dist: 0.1810
+[F:631] [Post-Plat] RB Pos: -6.258916 | Bounds Center: -6.270811
+[F:631] [Corners] BottomLeft X: -6.983812
+[F:631] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:631] [ResolveH] Ray 0 MISS. Origin: -5.557809
+[F:631] [Final] MovePos: -6.258916
+[F:632] === FRAME START | Pos: -6.258916, 25.375490 | VelInput: 0.0000 ===
+[F:632] [Platform] Raw Move: -0.166000
+[F:632] [Guard] CLEAR. Cast Origin: -6.270811 Size: 1.4260 Dist: 0.1810
+[F:632] [Post-Plat] RB Pos: -6.424916 | Bounds Center: -6.436810
+[F:632] [Corners] BottomLeft X: -7.149812
+[F:632] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:632] [ResolveH] Ray 0 MISS. Origin: -5.723809
+[F:632] [Final] MovePos: -6.424916
+[F:633] === FRAME START | Pos: -6.424916, 25.375490 | VelInput: 0.0000 ===
+[F:633] [Platform] Raw Move: -0.166000
+[F:633] [Guard] CLEAR. Cast Origin: -6.436810 Size: 1.4260 Dist: 0.1810
+[F:633] [Post-Plat] RB Pos: -6.590916 | Bounds Center: -6.602810
+[F:633] [Corners] BottomLeft X: -7.315812
+[F:633] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:633] [ResolveH] Ray 0 MISS. Origin: -5.889809
+[F:633] [Final] MovePos: -6.590916
+[F:634] === FRAME START | Pos: -6.590916, 25.375490 | VelInput: 0.0000 ===
+[F:634] [Platform] Raw Move: -0.166000
+[F:634] [Guard] CLEAR. Cast Origin: -6.602810 Size: 1.4260 Dist: 0.1810
+[F:634] [Post-Plat] RB Pos: -6.756916 | Bounds Center: -6.768810
+[F:634] [Corners] BottomLeft X: -7.481812
+[F:634] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:634] [ResolveH] Ray 0 MISS. Origin: -6.055809
+[F:634] [Final] MovePos: -6.756916
+[F:635] === FRAME START | Pos: -6.756916, 25.375490 | VelInput: 0.0000 ===
+[F:635] [Platform] Raw Move: -0.166000
+[F:635] [Guard] CLEAR. Cast Origin: -6.768810 Size: 1.4260 Dist: 0.1810
+[F:635] [Post-Plat] RB Pos: -6.922915 | Bounds Center: -6.934810
+[F:635] [Corners] BottomLeft X: -7.647812
+[F:635] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:635] [ResolveH] Ray 0 MISS. Origin: -6.221808
+[F:635] [Final] MovePos: -6.922915
+[F:636] === FRAME START | Pos: -6.922915, 25.375490 | VelInput: 0.0000 ===
+[F:636] [Platform] Raw Move: -0.166000
+[F:636] [Guard] CLEAR. Cast Origin: -6.934810 Size: 1.4260 Dist: 0.1810
+[F:636] [Post-Plat] RB Pos: -7.088915 | Bounds Center: -7.100810
+[F:636] [Corners] BottomLeft X: -7.813812
+[F:636] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:636] [ResolveH] Ray 0 MISS. Origin: -6.387808
+[F:636] [Final] MovePos: -7.088915
+[F:637] === FRAME START | Pos: -7.088915, 25.375490 | VelInput: 0.0000 ===
+[F:637] [Platform] Raw Move: -0.166000
+[F:637] [Guard] CLEAR. Cast Origin: -7.100810 Size: 1.4260 Dist: 0.1810
+[F:637] [Post-Plat] RB Pos: -7.254915 | Bounds Center: -7.266810
+[F:637] [Corners] BottomLeft X: -7.979812
+[F:637] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:637] [ResolveH] Ray 0 MISS. Origin: -6.553808
+[F:637] [Final] MovePos: -7.254915
+[F:638] === FRAME START | Pos: -7.254915, 25.375490 | VelInput: 0.0000 ===
+[F:638] [Platform] Raw Move: -0.166000
+[F:638] [Guard] CLEAR. Cast Origin: -7.266810 Size: 1.4260 Dist: 0.1810
+[F:638] [Post-Plat] RB Pos: -7.420915 | Bounds Center: -7.432810
+[F:638] [Corners] BottomLeft X: -8.145811
+[F:638] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:638] [ResolveH] Ray 0 MISS. Origin: -6.719808
+[F:638] [Final] MovePos: -7.420915
+[F:639] === FRAME START | Pos: -7.420915, 25.375490 | VelInput: 0.0000 ===
+[F:639] [Platform] Raw Move: -0.166000
+[F:639] [Guard] CLEAR. Cast Origin: -7.432810 Size: 1.4260 Dist: 0.1810
+[F:639] [Post-Plat] RB Pos: -7.586915 | Bounds Center: -7.598809
+[F:639] [Corners] BottomLeft X: -8.311810
+[F:639] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:639] [ResolveH] Ray 0 MISS. Origin: -6.885808
+[F:639] [Final] MovePos: -7.586915
+[F:640] === FRAME START | Pos: -7.586915, 25.375490 | VelInput: 0.0000 ===
+[F:640] [Platform] Raw Move: -0.166000
+[F:640] [Guard] CLEAR. Cast Origin: -7.598809 Size: 1.4260 Dist: 0.1810
+[F:640] [Post-Plat] RB Pos: -7.752915 | Bounds Center: -7.764810
+[F:640] [Corners] BottomLeft X: -8.477811
+[F:640] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:640] [ResolveH] Ray 0 MISS. Origin: -7.051808
+[F:640] [Final] MovePos: -7.752915
+[F:641] === FRAME START | Pos: -7.752915, 25.375490 | VelInput: 0.0000 ===
+[F:641] [Platform] Raw Move: -0.166000
+[F:641] [Guard] CLEAR. Cast Origin: -7.764810 Size: 1.4260 Dist: 0.1810
+[F:641] [Post-Plat] RB Pos: -7.918915 | Bounds Center: -7.930809
+[F:641] [Corners] BottomLeft X: -8.643810
+[F:641] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:641] [ResolveH] Ray 0 MISS. Origin: -7.217808
+[F:641] [Final] MovePos: -7.918915
+[F:642] === FRAME START | Pos: -7.918915, 25.375490 | VelInput: 0.0000 ===
+[F:642] [Platform] Raw Move: -0.166000
+[F:642] [Guard] CLEAR. Cast Origin: -7.930809 Size: 1.4260 Dist: 0.1810
+[F:642] [Post-Plat] RB Pos: -8.084914 | Bounds Center: -8.096808
+[F:642] [Corners] BottomLeft X: -8.809810
+[F:642] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:642] [ResolveH] Ray 0 MISS. Origin: -7.383807
+[F:642] [Final] MovePos: -8.084914
+[F:643] === FRAME START | Pos: -8.084914, 25.375490 | VelInput: 0.0000 ===
+[F:643] [Platform] Raw Move: -0.166000
+[F:643] [Guard] CLEAR. Cast Origin: -8.096808 Size: 1.4260 Dist: 0.1810
+[F:643] [Post-Plat] RB Pos: -8.250914 | Bounds Center: -8.262808
+[F:643] [Corners] BottomLeft X: -8.975809
+[F:643] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:643] [ResolveH] Ray 0 MISS. Origin: -7.549807
+[F:643] [Final] MovePos: -8.250914
+[F:644] === FRAME START | Pos: -8.250914, 25.375490 | VelInput: 0.0000 ===
+[F:644] [Platform] Raw Move: -0.166000
+[F:644] [Guard] CLEAR. Cast Origin: -8.262808 Size: 1.4260 Dist: 0.1810
+[F:644] [Post-Plat] RB Pos: -8.416913 | Bounds Center: -8.428807
+[F:644] [Corners] BottomLeft X: -9.141809
+[F:644] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:644] [ResolveH] Ray 0 MISS. Origin: -7.715806
+[F:644] [Final] MovePos: -8.416913
+[F:645] === FRAME START | Pos: -8.416913, 25.375490 | VelInput: 0.0000 ===
+[F:645] [Platform] Raw Move: -0.166000
+[F:645] [Guard] CLEAR. Cast Origin: -8.428807 Size: 1.4260 Dist: 0.1810
+[F:645] [Post-Plat] RB Pos: -8.582912 | Bounds Center: -8.594807
+[F:645] [Corners] BottomLeft X: -9.307808
+[F:645] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:645] [ResolveH] Ray 0 MISS. Origin: -7.881805
+[F:645] [Final] MovePos: -8.582912
+[F:646] === FRAME START | Pos: -8.582912, 25.375490 | VelInput: 0.0000 ===
+[F:646] [Platform] Raw Move: -0.166000
+[F:646] [Guard] CLEAR. Cast Origin: -8.594807 Size: 1.4260 Dist: 0.1810
+[F:646] [Post-Plat] RB Pos: -8.748912 | Bounds Center: -8.760807
+[F:646] [Corners] BottomLeft X: -9.473808
+[F:646] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:646] [ResolveH] Ray 0 MISS. Origin: -8.047806
+[F:646] [Final] MovePos: -8.748912
+[F:647] === FRAME START | Pos: -8.748912, 25.375490 | VelInput: 0.0000 ===
+[F:647] [Platform] Raw Move: -0.166000
+[F:647] [Guard] CLEAR. Cast Origin: -8.760807 Size: 1.4260 Dist: 0.1810
+[F:647] [Post-Plat] RB Pos: -8.914911 | Bounds Center: -8.926805
+[F:647] [Corners] BottomLeft X: -9.639807
+[F:647] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:647] [ResolveH] Ray 0 MISS. Origin: -8.213804
+[F:647] [Final] MovePos: -8.914911
+[F:648] === FRAME START | Pos: -8.914911, 25.375490 | VelInput: 0.0000 ===
+[F:648] [Platform] Raw Move: -0.166000
+[F:648] [Guard] CLEAR. Cast Origin: -8.926805 Size: 1.4260 Dist: 0.1810
+[F:648] [Post-Plat] RB Pos: -9.080911 | Bounds Center: -9.092806
+[F:648] [Corners] BottomLeft X: -9.805807
+[F:648] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:648] [ResolveH] Ray 0 MISS. Origin: -8.379805
+[F:648] [Final] MovePos: -9.080911
+[F:649] === FRAME START | Pos: -9.080911, 25.375490 | VelInput: 0.0000 ===
+[F:649] [Platform] Raw Move: -0.166000
+[F:649] [Guard] CLEAR. Cast Origin: -9.092806 Size: 1.4260 Dist: 0.1810
+[F:649] [Post-Plat] RB Pos: -9.246910 | Bounds Center: -9.258804
+[F:649] [Corners] BottomLeft X: -9.971806
+[F:649] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:649] [ResolveH] Ray 0 MISS. Origin: -8.545803
+[F:649] [Final] MovePos: -9.246910
+[F:650] === FRAME START | Pos: -9.246910, 25.375490 | VelInput: 0.0000 ===
+[F:650] [Platform] Raw Move: -0.166000
+[F:650] [Guard] CLEAR. Cast Origin: -9.258804 Size: 1.4260 Dist: 0.1810
+[F:650] [Post-Plat] RB Pos: -9.412910 | Bounds Center: -9.424805
+[F:650] [Corners] BottomLeft X: -10.137810
+[F:650] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:650] [ResolveH] Ray 0 MISS. Origin: -8.711803
+[F:650] [Final] MovePos: -9.412910
+[F:651] === FRAME START | Pos: -9.412910, 25.375490 | VelInput: 0.0000 ===
+[F:651] [Platform] Raw Move: -0.166000
+[F:651] [Guard] CLEAR. Cast Origin: -9.424805 Size: 1.4260 Dist: 0.1810
+[F:651] [Post-Plat] RB Pos: -9.578909 | Bounds Center: -9.590803
+[F:651] [Corners] BottomLeft X: -10.303800
+[F:651] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:651] [ResolveH] Ray 0 MISS. Origin: -8.877802
+[F:651] [Final] MovePos: -9.578909
+[F:652] === FRAME START | Pos: -9.578909, 25.375490 | VelInput: 0.0000 ===
+[F:652] [Platform] Raw Move: -0.166000
+[F:652] [Guard] CLEAR. Cast Origin: -9.590803 Size: 1.4260 Dist: 0.1810
+[F:652] [Post-Plat] RB Pos: -9.744908 | Bounds Center: -9.756804
+[F:652] [Corners] BottomLeft X: -10.469800
+[F:652] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:652] [ResolveH] Ray 0 MISS. Origin: -9.043802
+[F:652] [Final] MovePos: -9.744908
+[F:653] === FRAME START | Pos: -9.744908, 25.375490 | VelInput: 0.0000 ===
+[F:653] [Platform] Raw Move: -0.166000
+[F:653] [Guard] CLEAR. Cast Origin: -9.756804 Size: 1.4260 Dist: 0.1810
+[F:653] [Post-Plat] RB Pos: -9.910908 | Bounds Center: -9.922802
+[F:653] [Corners] BottomLeft X: -10.635800
+[F:653] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:653] [ResolveH] Ray 0 MISS. Origin: -9.209801
+[F:653] [Final] MovePos: -9.910908
+[F:654] === FRAME START | Pos: -9.910908, 25.375490 | VelInput: 0.0000 ===
+[F:654] [Platform] Raw Move: -0.166000
+[F:654] [Guard] CLEAR. Cast Origin: -9.922802 Size: 1.4260 Dist: 0.1810
+[F:654] [Post-Plat] RB Pos: -10.076910 | Bounds Center: -10.088800
+[F:654] [Corners] BottomLeft X: -10.801800
+[F:654] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:654] [ResolveH] Ray 0 MISS. Origin: -9.375801
+[F:654] [Final] MovePos: -10.076910
+[F:655] === FRAME START | Pos: -10.076910, 25.375490 | VelInput: 0.0000 ===
+[F:655] [Platform] Raw Move: -0.166000
+[F:655] [Guard] CLEAR. Cast Origin: -10.088800 Size: 1.4260 Dist: 0.1810
+[F:655] [Post-Plat] RB Pos: -10.242910 | Bounds Center: -10.254800
+[F:655] [Corners] BottomLeft X: -10.967800
+[F:655] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:655] [ResolveH] Ray 0 MISS. Origin: -9.541800
+[F:655] [Final] MovePos: -10.242910
+[F:656] === FRAME START | Pos: -10.242910, 25.375490 | VelInput: 0.0000 ===
+[F:656] [Platform] Raw Move: -0.166000
+[F:656] [Guard] CLEAR. Cast Origin: -10.254800 Size: 1.4260 Dist: 0.1810
+[F:656] [Post-Plat] RB Pos: -10.408910 | Bounds Center: -10.420800
+[F:656] [Corners] BottomLeft X: -11.133800
+[F:656] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:656] [ResolveH] Ray 0 MISS. Origin: -9.707800
+[F:656] [Final] MovePos: -10.408910
+[F:657] === FRAME START | Pos: -10.408910, 25.375490 | VelInput: 0.0000 ===
+[F:657] [Platform] Raw Move: -0.166000
+[F:657] [Guard] CLEAR. Cast Origin: -10.420800 Size: 1.4260 Dist: 0.1810
+[F:657] [Post-Plat] RB Pos: -10.574910 | Bounds Center: -10.586800
+[F:657] [Corners] BottomLeft X: -11.299800
+[F:657] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:657] [ResolveH] Ray 0 MISS. Origin: -9.873798
+[F:657] [Final] MovePos: -10.574910
+[F:658] === FRAME START | Pos: -10.574910, 25.375490 | VelInput: 0.0000 ===
+[F:658] [Platform] Raw Move: -0.166000
+[F:658] [Guard] CLEAR. Cast Origin: -10.586800 Size: 1.4260 Dist: 0.1810
+[F:658] [Post-Plat] RB Pos: -10.740900 | Bounds Center: -10.752800
+[F:658] [Corners] BottomLeft X: -11.465800
+[F:658] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:658] [ResolveH] Ray 0 MISS. Origin: -10.039800
+[F:658] [Final] MovePos: -10.740900
+[F:659] === FRAME START | Pos: -10.740900, 25.375490 | VelInput: 0.0000 ===
+[F:659] [Platform] Raw Move: -0.166000
+[F:659] [Guard] CLEAR. Cast Origin: -10.752800 Size: 1.4260 Dist: 0.1810
+[F:659] [Post-Plat] RB Pos: -10.906900 | Bounds Center: -10.918800
+[F:659] [Corners] BottomLeft X: -11.631800
+[F:659] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:659] [ResolveH] Ray 0 MISS. Origin: -10.205800
+[F:659] [Final] MovePos: -10.906900
+[F:660] === FRAME START | Pos: -10.906900, 25.375490 | VelInput: 0.0000 ===
+[F:660] [Platform] Raw Move: -0.166000
+[F:660] [Guard] CLEAR. Cast Origin: -10.918800 Size: 1.4260 Dist: 0.1810
+[F:660] [Post-Plat] RB Pos: -11.072900 | Bounds Center: -11.084800
+[F:660] [Corners] BottomLeft X: -11.797800
+[F:660] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:660] [ResolveH] Ray 0 MISS. Origin: -10.371800
+[F:660] [Final] MovePos: -11.072900
+[F:661] === FRAME START | Pos: -11.072900, 25.375490 | VelInput: 0.0000 ===
+[F:661] [Platform] Raw Move: -0.166000
+[F:661] [Guard] CLEAR. Cast Origin: -11.084800 Size: 1.4260 Dist: 0.1810
+[F:661] [Post-Plat] RB Pos: -11.238900 | Bounds Center: -11.250800
+[F:661] [Corners] BottomLeft X: -11.963800
+[F:661] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:661] [ResolveH] Ray 0 MISS. Origin: -10.537800
+[F:661] [Final] MovePos: -11.238900
+[F:662] === FRAME START | Pos: -11.238900, 25.375490 | VelInput: 0.0000 ===
+[F:662] [Platform] Raw Move: -0.166000
+[F:662] [Guard] CLEAR. Cast Origin: -11.250800 Size: 1.4260 Dist: 0.1810
+[F:662] [Post-Plat] RB Pos: -11.404900 | Bounds Center: -11.416800
+[F:662] [Corners] BottomLeft X: -12.129800
+[F:662] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:662] [ResolveH] Ray 0 MISS. Origin: -10.703800
+[F:662] [Final] MovePos: -11.404900
+[F:663] === FRAME START | Pos: -11.404900, 25.375490 | VelInput: 0.0000 ===
+[F:663] [Platform] Raw Move: -0.166000
+[F:663] [Guard] CLEAR. Cast Origin: -11.416800 Size: 1.4260 Dist: 0.1810
+[F:663] [Post-Plat] RB Pos: -11.570900 | Bounds Center: -11.582800
+[F:663] [Corners] BottomLeft X: -12.295800
+[F:663] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:663] [ResolveH] Ray 0 MISS. Origin: -10.869790
+[F:663] [Final] MovePos: -11.570900
+[F:664] === FRAME START | Pos: -11.570900, 25.375490 | VelInput: 0.0000 ===
+[F:664] [Platform] Raw Move: -0.166000
+[F:664] [Guard] CLEAR. Cast Origin: -11.582800 Size: 1.4260 Dist: 0.1810
+[F:664] [Post-Plat] RB Pos: -11.736900 | Bounds Center: -11.748800
+[F:664] [Corners] BottomLeft X: -12.461800
+[F:664] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:664] [ResolveH] Ray 0 MISS. Origin: -11.035800
+[F:664] [Final] MovePos: -11.736900
+[F:665] === FRAME START | Pos: -11.736900, 25.375490 | VelInput: 0.0000 ===
+[F:665] [Platform] Raw Move: -0.166000
+[F:665] [Guard] CLEAR. Cast Origin: -11.748800 Size: 1.4260 Dist: 0.1810
+[F:665] [Post-Plat] RB Pos: -11.902900 | Bounds Center: -11.914790
+[F:665] [Corners] BottomLeft X: -12.627800
+[F:665] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:665] [ResolveH] Ray 0 MISS. Origin: -11.201790
+[F:665] [Final] MovePos: -11.902900
+[F:666] === FRAME START | Pos: -11.902900, 25.375490 | VelInput: 0.0000 ===
+[F:666] [Platform] Raw Move: -0.166000
+[F:666] [Guard] CLEAR. Cast Origin: -11.914790 Size: 1.4260 Dist: 0.1810
+[F:666] [Post-Plat] RB Pos: -12.068900 | Bounds Center: -12.080800
+[F:666] [Corners] BottomLeft X: -12.793800
+[F:666] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:666] [ResolveH] Ray 0 MISS. Origin: -11.367790
+[F:666] [Final] MovePos: -12.068900
+[F:667] === FRAME START | Pos: -12.068900, 25.375490 | VelInput: 0.0000 ===
+[F:667] [Platform] Raw Move: -0.166000
+[F:667] [Guard] CLEAR. Cast Origin: -12.080800 Size: 1.4260 Dist: 0.1810
+[F:667] [Post-Plat] RB Pos: -12.234900 | Bounds Center: -12.246790
+[F:667] [Corners] BottomLeft X: -12.959790
+[F:667] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:667] [ResolveH] Ray 0 MISS. Origin: -11.533790
+[F:667] [Final] MovePos: -12.234900
+[F:668] === FRAME START | Pos: -12.234900, 25.375490 | VelInput: 0.0000 ===
+[F:668] [Platform] Raw Move: -0.166000
+[F:668] [Guard] CLEAR. Cast Origin: -12.246790 Size: 1.4260 Dist: 0.1810
+[F:668] [Post-Plat] RB Pos: -12.400900 | Bounds Center: -12.412790
+[F:668] [Corners] BottomLeft X: -13.125800
+[F:668] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:668] [ResolveH] Ray 0 MISS. Origin: -11.699790
+[F:668] [Final] MovePos: -12.400900
+[F:669] === FRAME START | Pos: -12.400900, 25.375490 | VelInput: 0.0000 ===
+[F:669] [Platform] Raw Move: -0.166000
+[F:669] [Guard] CLEAR. Cast Origin: -12.412790 Size: 1.4260 Dist: 0.1810
+[F:669] [Post-Plat] RB Pos: -12.566900 | Bounds Center: -12.578790
+[F:669] [Corners] BottomLeft X: -13.291790
+[F:669] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:669] [ResolveH] Ray 0 MISS. Origin: -11.865790
+[F:669] [Final] MovePos: -12.566900
+[F:670] === FRAME START | Pos: -12.566900, 25.375490 | VelInput: 0.0000 ===
+[F:670] [Platform] Raw Move: -0.166000
+[F:670] [Guard] CLEAR. Cast Origin: -12.578790 Size: 1.4260 Dist: 0.1810
+[F:670] [Post-Plat] RB Pos: -12.732900 | Bounds Center: -12.744790
+[F:670] [Corners] BottomLeft X: -13.457790
+[F:670] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:670] [ResolveH] Ray 0 MISS. Origin: -12.031790
+[F:670] [Final] MovePos: -12.732900
+[F:671] === FRAME START | Pos: -12.732900, 25.375490 | VelInput: 0.0000 ===
+[F:671] [Platform] Raw Move: -0.166000
+[F:671] [Guard] CLEAR. Cast Origin: -12.744790 Size: 1.4260 Dist: 0.1810
+[F:671] [Post-Plat] RB Pos: -12.898900 | Bounds Center: -12.910790
+[F:671] [Corners] BottomLeft X: -13.623790
+[F:671] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:671] [ResolveH] Ray 0 MISS. Origin: -12.197790
+[F:671] [Final] MovePos: -12.898900
+[F:672] === FRAME START | Pos: -12.898900, 25.375490 | VelInput: 0.0000 ===
+[F:672] [Platform] Raw Move: -0.166000
+[F:672] [Guard] CLEAR. Cast Origin: -12.910790 Size: 1.4260 Dist: 0.1810
+[F:672] [Post-Plat] RB Pos: -13.064900 | Bounds Center: -13.076790
+[F:672] [Corners] BottomLeft X: -13.789790
+[F:672] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:672] [ResolveH] Ray 0 MISS. Origin: -12.363790
+[F:672] [Final] MovePos: -13.064900
+[F:673] === FRAME START | Pos: -13.064900, 25.375490 | VelInput: 0.0000 ===
+[F:673] [Platform] Raw Move: -0.166000
+[F:673] [Guard] CLEAR. Cast Origin: -13.076790 Size: 1.4260 Dist: 0.1810
+[F:673] [Post-Plat] RB Pos: -13.230900 | Bounds Center: -13.242790
+[F:673] [Corners] BottomLeft X: -13.955790
+[F:673] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:673] [ResolveH] Ray 0 MISS. Origin: -12.529790
+[F:673] [Final] MovePos: -13.230900
+[F:674] === FRAME START | Pos: -13.230900, 25.375490 | VelInput: 0.0000 ===
+[F:674] [Platform] Raw Move: -0.166000
+[F:674] [Guard] CLEAR. Cast Origin: -13.242790 Size: 1.4260 Dist: 0.1810
+[F:674] [Post-Plat] RB Pos: -13.396900 | Bounds Center: -13.408790
+[F:674] [Corners] BottomLeft X: -14.121790
+[F:674] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:674] [ResolveH] Ray 0 MISS. Origin: -12.695790
+[F:674] [Final] MovePos: -13.396900
+[F:675] === FRAME START | Pos: -13.396900, 25.375490 | VelInput: 0.0000 ===
+[F:675] [Platform] Raw Move: -0.166000
+[F:675] [Guard] CLEAR. Cast Origin: -13.408790 Size: 1.4260 Dist: 0.1810
+[F:675] [Post-Plat] RB Pos: -13.562890 | Bounds Center: -13.574790
+[F:675] [Corners] BottomLeft X: -14.287790
+[F:675] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:675] [ResolveH] Ray 0 MISS. Origin: -12.861790
+[F:675] [Final] MovePos: -13.562890
+[F:676] === FRAME START | Pos: -13.562890, 25.375490 | VelInput: 0.0000 ===
+[F:676] [Platform] Raw Move: -0.166000
+[F:676] [Guard] CLEAR. Cast Origin: -13.574790 Size: 1.4260 Dist: 0.1810
+[F:676] [Post-Plat] RB Pos: -13.728890 | Bounds Center: -13.740790
+[F:676] [Corners] BottomLeft X: -14.453790
+[F:676] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:676] [ResolveH] Ray 0 MISS. Origin: -13.027790
+[F:676] [Final] MovePos: -13.728890
+[F:677] === FRAME START | Pos: -13.728890, 25.375490 | VelInput: 0.0000 ===
+[F:677] [Platform] Raw Move: -0.166000
+[F:677] [Guard] CLEAR. Cast Origin: -13.740790 Size: 1.4260 Dist: 0.1810
+[F:677] [Post-Plat] RB Pos: -13.894890 | Bounds Center: -13.906790
+[F:677] [Corners] BottomLeft X: -14.619790
+[F:677] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:677] [ResolveH] Ray 0 MISS. Origin: -13.193790
+[F:677] [Final] MovePos: -13.894890
+[F:678] === FRAME START | Pos: -13.894890, 25.375490 | VelInput: 0.0000 ===
+[F:678] [Platform] Raw Move: -0.166000
+[F:678] [Guard] CLEAR. Cast Origin: -13.906790 Size: 1.4260 Dist: 0.1810
+[F:678] [Post-Plat] RB Pos: -14.060890 | Bounds Center: -14.072790
+[F:678] [Corners] BottomLeft X: -14.785790
+[F:678] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:678] [ResolveH] Ray 0 MISS. Origin: -13.359790
+[F:678] [Final] MovePos: -14.060890
+[F:679] === FRAME START | Pos: -14.060890, 25.375490 | VelInput: 0.0000 ===
+[F:679] [Platform] Raw Move: -0.166000
+[F:679] [Guard] CLEAR. Cast Origin: -14.072790 Size: 1.4260 Dist: 0.1810
+[F:679] [Post-Plat] RB Pos: -14.226890 | Bounds Center: -14.238790
+[F:679] [Corners] BottomLeft X: -14.951790
+[F:679] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:679] [ResolveH] Ray 0 MISS. Origin: -13.525790
+[F:679] [Final] MovePos: -14.226890
+[F:680] === FRAME START | Pos: -14.226890, 25.375490 | VelInput: 0.0000 ===
+[F:680] [Platform] Raw Move: -0.166000
+[F:680] [Guard] HIT WALL! Dist: 0.043213 | Normal: (1.00, 0.00)
+[F:680] [Guard] Clamped Move To: -0.027213
+[F:680] [Post-Plat] RB Pos: -14.226890 | Bounds Center: -14.238790
+[F:680] [Corners] BottomLeft X: -14.951790
+[F:680] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:680] [ResolveH] Ray 0 MISS. Origin: -13.525790
+[F:680] [Final] MovePos: -14.226890
+[F:681] === FRAME START | Pos: -14.226890, 25.375490 | VelInput: 0.0000 ===
+[F:681] [Platform] Raw Move: -0.166000
+[F:681] [Guard] HIT WALL! Dist: 0.043213 | Normal: (1.00, 0.00)
+[F:681] [Guard] Clamped Move To: -0.027213
+[F:681] [Post-Plat] RB Pos: -14.226890 | Bounds Center: -14.238790
+[F:681] [Corners] BottomLeft X: -14.951790
+[F:681] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:681] [ResolveH] Ray 0 MISS. Origin: -13.525790
+[F:681] [Final] MovePos: -14.226890
+[F:682] === FRAME START | Pos: -14.226890, 25.375490 | VelInput: 0.0000 ===
+[F:682] [Platform] Raw Move: -0.166000
+[F:682] [Guard] HIT WALL! Dist: 0.043213 | Normal: (1.00, 0.00)
+[F:682] [Guard] Clamped Move To: -0.027213
+[F:682] [Post-Plat] RB Pos: -14.226890 | Bounds Center: -14.238790
+[F:682] [Corners] BottomLeft X: -14.951790
+[F:682] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:682] [ResolveH] Ray 0 MISS. Origin: -13.525790
+[F:682] [Final] MovePos: -14.226890
+[F:683] === FRAME START | Pos: -14.226890, 25.375490 | VelInput: 0.0000 ===
+[F:683] [Platform] Raw Move: -0.166000
+[F:683] [Guard] HIT WALL! Dist: 0.043213 | Normal: (1.00, 0.00)
+[F:683] [Guard] Clamped Move To: -0.027213
+[F:683] [Post-Plat] RB Pos: -14.226890 | Bounds Center: -14.238790
+[F:683] [Corners] BottomLeft X: -14.951790
+[F:683] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:683] [ResolveH] Ray 0 MISS. Origin: -13.525790
+[F:683] [Final] MovePos: -14.226890
+[F:684] === FRAME START | Pos: -14.226890, 25.375490 | VelInput: 0.0000 ===
+[F:684] [Platform] Raw Move: -0.166000
+[F:684] [Guard] HIT WALL! Dist: 0.043213 | Normal: (1.00, 0.00)
+[F:684] [Guard] Clamped Move To: -0.027213
+[F:684] [Post-Plat] RB Pos: -14.226890 | Bounds Center: -14.238790
+[F:684] [Corners] BottomLeft X: -14.951790
+[F:684] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:684] [ResolveH] Ray 0 MISS. Origin: -13.525790
+[F:684] [Final] MovePos: -14.226890
+[F:685] === FRAME START | Pos: -14.226890, 25.375490 | VelInput: 0.0000 ===
+[F:685] [Platform] Raw Move: -0.166000
+[F:685] [Guard] HIT WALL! Dist: 0.043213 | Normal: (1.00, 0.00)
+[F:685] [Guard] Clamped Move To: -0.027213
+[F:685] [Post-Plat] RB Pos: -14.226890 | Bounds Center: -14.238790
+[F:685] [Corners] BottomLeft X: -14.951790
+[F:685] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:685] [ResolveH] Ray 0 MISS. Origin: -13.525790
+[F:685] [Final] MovePos: -14.226890
+[F:686] === FRAME START | Pos: -14.226890, 25.375490 | VelInput: 0.0000 ===
+[F:686] [Platform] Raw Move: -0.166000
+[F:686] [Guard] HIT WALL! Dist: 0.043213 | Normal: (1.00, 0.00)
+[F:686] [Guard] Clamped Move To: -0.027213
+[F:686] [Post-Plat] RB Pos: -14.226890 | Bounds Center: -14.238790
+[F:686] [Corners] BottomLeft X: -14.951790
+[F:686] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:686] [ResolveH] Ray 0 MISS. Origin: -13.525790
+[F:686] [Final] MovePos: -14.226890
+[F:687] === FRAME START | Pos: -14.226890, 25.375490 | VelInput: 0.0000 ===
+[F:687] [Platform] Raw Move: -0.166000
+[F:687] [Guard] HIT WALL! Dist: 0.043213 | Normal: (1.00, 0.00)
+[F:687] [Guard] Clamped Move To: -0.027213
+[F:687] [Post-Plat] RB Pos: -14.226890 | Bounds Center: -14.238790
+[F:687] [Corners] BottomLeft X: -14.951790
+[F:687] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:687] [ResolveH] Ray 0 MISS. Origin: -13.525790
+[F:687] [Final] MovePos: -14.226890
+[F:688] === FRAME START | Pos: -14.226890, 25.375490 | VelInput: 0.0000 ===
+[F:688] [Platform] Raw Move: -0.166000
+[F:688] [Guard] HIT WALL! Dist: 0.043213 | Normal: (1.00, 0.00)
+[F:688] [Guard] Clamped Move To: -0.027213
+[F:688] [Post-Plat] RB Pos: -14.226890 | Bounds Center: -14.238790
+[F:688] [Corners] BottomLeft X: -14.951790
+[F:688] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:688] [ResolveH] Ray 0 MISS. Origin: -13.525790
+[F:688] [Final] MovePos: -14.226890
+[F:689] === FRAME START | Pos: -14.226890, 25.375490 | VelInput: 0.0000 ===
+[F:689] [Platform] Raw Move: -0.166000
+[F:689] [Guard] HIT WALL! Dist: 0.043213 | Normal: (1.00, 0.00)
+[F:689] [Guard] Clamped Move To: -0.027213
+[F:689] [Post-Plat] RB Pos: -14.226890 | Bounds Center: -14.238790
+[F:689] [Corners] BottomLeft X: -14.951790
+[F:689] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:689] [ResolveH] Ray 0 MISS. Origin: -13.525790
+[F:689] [Final] MovePos: -14.226890
+[F:690] === FRAME START | Pos: -14.226890, 25.375490 | VelInput: 0.0000 ===
+[F:690] [Platform] Raw Move: -0.166000
+[F:690] [Guard] HIT WALL! Dist: 0.043213 | Normal: (1.00, 0.00)
+[F:690] [Guard] Clamped Move To: -0.027213
+[F:690] [Post-Plat] RB Pos: -14.226890 | Bounds Center: -14.238790
+[F:690] [Corners] BottomLeft X: -14.951790
+[F:690] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:690] [ResolveH] Ray 0 MISS. Origin: -13.525790
+[F:690] [Final] MovePos: -14.226890
+[F:691] === FRAME START | Pos: -14.226890, 25.375490 | VelInput: 0.0000 ===
+[F:691] [Platform] Raw Move: -0.166000
+[F:691] [Guard] HIT WALL! Dist: 0.043213 | Normal: (1.00, 0.00)
+[F:691] [Guard] Clamped Move To: -0.027213
+[F:691] [Post-Plat] RB Pos: -14.226890 | Bounds Center: -14.238790
+[F:691] [Corners] BottomLeft X: -14.951790
+[F:691] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:691] [ResolveH] Ray 0 MISS. Origin: -13.525790
+[F:691] [Final] MovePos: -14.226890
+[F:692] === FRAME START | Pos: -14.226890, 25.375490 | VelInput: 0.0000 ===
+[F:692] [Platform] Raw Move: -0.166000
+[F:692] [Guard] HIT WALL! Dist: 0.043213 | Normal: (1.00, 0.00)
+[F:692] [Guard] Clamped Move To: -0.027213
+[F:692] [Post-Plat] RB Pos: -14.226890 | Bounds Center: -14.238790
+[F:692] [Corners] BottomLeft X: -14.951790
+[F:692] [ResolveH] InputVel: 0.000000 | Dir: 1 | RayLen: 0.030000
+[F:692] [ResolveH] Ray 0 MISS. Origin: -13.525790
+[F:692] [Final] MovePos: -14.226890
+[F:693] === FRAME START | Pos: -14.226890, 25.375490 | VelInput: 0.0043 ===
+[F:693] [Platform] Raw Move: -0.166000
+[F:693] [Guard] HIT WALL! Dist: 0.043213 | Normal: (1.00, 0.00)
+[F:693] [Guard] Clamped Move To: -0.027213
+[F:693] [Post-Plat] RB Pos: -14.226890 | Bounds Center: -14.238790
+[F:693] [Corners] BottomLeft X: -14.951790
+[F:693] [ResolveH] InputVel: 0.004306 | Dir: 1 | RayLen: 0.030000
+[F:693] [ResolveH] Ray 0 MISS. Origin: -13.525790
+[F:693] [Final] MovePos: -14.222590
+[F:694] === FRAME START | Pos: -14.222590, 25.375490 | VelInput: 0.0084 ===
+[F:694] [Platform] Raw Move: -0.166000
+[F:694] [Guard] HIT WALL! Dist: 0.047518 | Normal: (1.00, 0.00)
+[F:694] [Guard] Clamped Move To: -0.031518
+[F:694] [Post-Plat] RB Pos: -14.222590 | Bounds Center: -14.234480
+[F:694] [Corners] BottomLeft X: -14.947480
+[F:694] [ResolveH] InputVel: 0.008433 | Dir: 1 | RayLen: 0.030000
+[F:694] [ResolveH] Ray 0 MISS. Origin: -13.521480
+[F:694] [Final] MovePos: -14.214150
+[F:695] === FRAME START | Pos: -14.214150, 25.375490 | VelInput: 0.0124 ===
+[F:695] [Platform] Raw Move: -0.166000
+[F:695] [Guard] HIT WALL! Dist: 0.055948 | Normal: (1.00, 0.00)
+[F:695] [Guard] Clamped Move To: -0.039948
+[F:695] [Post-Plat] RB Pos: -14.214150 | Bounds Center: -14.226050
+[F:695] [Corners] BottomLeft X: -14.939050
+[F:695] [ResolveH] InputVel: 0.012388 | Dir: 1 | RayLen: 0.030000
+[F:695] [ResolveH] Ray 0 MISS. Origin: -13.513050
+[F:695] [Final] MovePos: -14.201770
+[F:696] === FRAME START | Pos: -14.201770, 25.375490 | VelInput: 0.0162 ===
+[F:696] [Platform] Raw Move: -0.166000
+[F:696] [Guard] HIT WALL! Dist: 0.068337 | Normal: (1.00, 0.00)
+[F:696] [Guard] Clamped Move To: -0.052337
+[F:696] [Post-Plat] RB Pos: -14.201770 | Bounds Center: -14.213660
+[F:696] [Corners] BottomLeft X: -14.926660
+[F:696] [ResolveH] InputVel: 0.016180 | Dir: 1 | RayLen: 0.031180
+[F:696] [ResolveH] Ray 0 MISS. Origin: -13.500660
+[F:696] [Final] MovePos: -14.185590
+[F:697] === FRAME START | Pos: -14.185590, 25.375490 | VelInput: 0.0043 ===
+[F:697] [Platform] Raw Move: -0.166000
+[F:697] [Guard] HIT WALL! Dist: 0.084518 | Normal: (1.00, 0.00)
+[F:697] [Guard] Clamped Move To: -0.068518
+[F:697] [Post-Plat] RB Pos: -14.185590 | Bounds Center: -14.197480
+[F:697] [Corners] BottomLeft X: -14.910480
+[F:697] [ResolveH] InputVel: 0.004306 | Dir: 1 | RayLen: 0.030000
+[F:697] [ResolveH] Ray 0 MISS. Origin: -13.484480
+[F:697] [Final] MovePos: -14.181280
+[F:698] === FRAME START | Pos: -14.181280, 25.683980 | VelInput: 0.0084 ===
+[F:698] [Corners] BottomLeft X: -14.906180
+[F:698] [ResolveH] InputVel: 0.008433 | Dir: 1 | RayLen: 0.030000
+[F:698] [ResolveH] Ray 0 MISS. Origin: -13.480170
+[F:698] [Final] MovePos: -14.172850
+[F:699] === FRAME START | Pos: -14.172850, 25.984990 | VelInput: 0.0124 ===
+[F:699] [Corners] BottomLeft X: -14.897740
+[F:699] [ResolveH] InputVel: 0.012388 | Dir: 1 | RayLen: 0.030000
+[F:699] [ResolveH] Ray 0 MISS. Origin: -13.471740
+[F:699] [Final] MovePos: -14.160460
+[F:700] === FRAME START | Pos: -14.160460, 26.278500 | VelInput: 0.0162 ===
+[F:700] [Corners] BottomLeft X: -14.885350
+[F:700] [ResolveH] InputVel: 0.016180 | Dir: 1 | RayLen: 0.031180
+[F:700] [ResolveH] Ray 0 MISS. Origin: -13.459350
+[F:700] [Final] MovePos: -14.144280
+[F:701] === FRAME START | Pos: -14.144280, 26.564520 | VelInput: 0.0198 ===
+[F:701] [Corners] BottomLeft X: -14.869170
+[F:701] [ResolveH] InputVel: 0.019814 | Dir: 1 | RayLen: 0.034814
+[F:701] [ResolveH] Ray 0 MISS. Origin: -13.443170
+[F:701] [Final] MovePos: -14.124470
+[F:702] === FRAME START | Pos: -14.124470, 26.843050 | VelInput: 0.0233 ===
+[F:702] [Corners] BottomLeft X: -14.849360
+[F:702] [ResolveH] InputVel: 0.023297 | Dir: 1 | RayLen: 0.038297
+[F:702] [ResolveH] Ray 0 MISS. Origin: -13.423360
+[F:702] [Final] MovePos: -14.101170
+[F:703] === FRAME START | Pos: -14.101170, 27.114080 | VelInput: 0.0266 ===
+[F:703] [Corners] BottomLeft X: -14.826070
+[F:703] [ResolveH] InputVel: 0.026636 | Dir: 1 | RayLen: 0.041636
+[F:703] [ResolveH] Ray 0 MISS. Origin: -13.400060
+[F:703] [Final] MovePos: -14.074530
+[F:704] === FRAME START | Pos: -14.074530, 27.377620 | VelInput: 0.0298 ===
+[F:704] [Corners] BottomLeft X: -14.799430
+[F:704] [ResolveH] InputVel: 0.029836 | Dir: 1 | RayLen: 0.044836
+[F:704] [ResolveH] Ray 0 MISS. Origin: -13.373430
+[F:704] [Final] MovePos: -14.044700
+[F:705] === FRAME START | Pos: -14.044700, 27.633660 | VelInput: 0.0329 ===
+[F:705] [Corners] BottomLeft X: -14.769590
+[F:705] [ResolveH] InputVel: 0.032904 | Dir: 1 | RayLen: 0.047904
+[F:705] [ResolveH] Ray 0 MISS. Origin: -13.343590
+[F:705] [Final] MovePos: -14.011790
+[F:706] === FRAME START | Pos: -14.011790, 27.882210 | VelInput: 0.0358 ===
+[F:706] [Corners] BottomLeft X: -14.736690
+[F:706] [ResolveH] InputVel: 0.035844 | Dir: 1 | RayLen: 0.050844
+[F:706] [ResolveH] Ray 0 MISS. Origin: -13.310690
+[F:706] [Final] MovePos: -13.975950
+[F:707] === FRAME START | Pos: -13.975950, 28.123270 | VelInput: 0.0387 ===
+[F:707] [Corners] BottomLeft X: -14.700840
+[F:707] [ResolveH] InputVel: 0.038662 | Dir: 1 | RayLen: 0.053662
+[F:707] [ResolveH] Ray 0 MISS. Origin: -13.274840
+[F:707] [Final] MovePos: -13.937290
+[F:708] === FRAME START | Pos: -13.937290, 28.356830 | VelInput: 0.0414 ===
+[F:708] [Corners] BottomLeft X: -14.662180
+[F:708] [ResolveH] InputVel: 0.041363 | Dir: 1 | RayLen: 0.056363
+[F:708] [ResolveH] Ray 0 MISS. Origin: -13.236180
+[F:708] [Final] MovePos: -13.895920
+[F:709] === FRAME START | Pos: -13.895920, 28.582900 | VelInput: 0.0440 ===
+[F:709] [Corners] BottomLeft X: -14.620820
+[F:709] [ResolveH] InputVel: 0.043952 | Dir: 1 | RayLen: 0.058952
+[F:709] [ResolveH] Ray 0 MISS. Origin: -13.194820
+[F:709] [Final] MovePos: -13.851970
+[F:710] === FRAME START | Pos: -13.851970, 28.801480 | VelInput: 0.0464 ===
+[F:710] [Corners] BottomLeft X: -14.576870
+[F:710] [ResolveH] InputVel: 0.046434 | Dir: 1 | RayLen: 0.061434
+[F:710] [ResolveH] Ray 0 MISS. Origin: -13.150870
+[F:710] [Final] MovePos: -13.805540
+[F:711] === FRAME START | Pos: -13.805540, 29.012560 | VelInput: 0.0488 ===
+[F:711] [Corners] BottomLeft X: -14.530430
+[F:711] [ResolveH] InputVel: 0.048812 | Dir: 1 | RayLen: 0.063812
+[F:711] [ResolveH] Ray 0 MISS. Origin: -13.104430
+[F:711] [Final] MovePos: -13.756730
+[F:712] === FRAME START | Pos: -13.756730, 29.216150 | VelInput: 0.0511 ===
+[F:712] [Corners] BottomLeft X: -14.481620
+[F:712] [ResolveH] InputVel: 0.051092 | Dir: 1 | RayLen: 0.066092
+[F:712] [ResolveH] Ray 0 MISS. Origin: -13.055620
+[F:712] [Final] MovePos: -13.705630
+[F:713] === FRAME START | Pos: -13.705630, 29.412250 | VelInput: 0.0533 ===
+[F:713] [Corners] BottomLeft X: -14.430530
+[F:713] [ResolveH] InputVel: 0.053278 | Dir: 1 | RayLen: 0.068278
+[F:713] [ResolveH] Ray 0 MISS. Origin: -13.004530
+[F:713] [Final] MovePos: -13.652360
+[F:714] === FRAME START | Pos: -13.652360, 29.600850 | VelInput: 0.0554 ===
+[F:714] [Corners] BottomLeft X: -14.377250
+[F:714] [ResolveH] InputVel: 0.055372 | Dir: 1 | RayLen: 0.070372
+[F:714] [ResolveH] Ray 0 MISS. Origin: -12.951250
+[F:714] [Final] MovePos: -13.596980
+[F:715] === FRAME START | Pos: -13.596980, 29.781960 | VelInput: 0.0574 ===
+[F:715] [Corners] BottomLeft X: -14.321880
+[F:715] [ResolveH] InputVel: 0.057380 | Dir: 1 | RayLen: 0.072380
+[F:715] [ResolveH] Ray 0 MISS. Origin: -12.895880
+[F:715] [Final] MovePos: -13.539600
+[F:716] === FRAME START | Pos: -13.539600, 29.955580 | VelInput: 0.0593 ===
+[F:716] [Corners] BottomLeft X: -14.264500
+[F:716] [ResolveH] InputVel: 0.059304 | Dir: 1 | RayLen: 0.074304
+[F:716] [ResolveH] Ray 0 MISS. Origin: -12.838500
+[F:716] [Final] MovePos: -13.480300
+[F:717] === FRAME START | Pos: -13.480300, 30.121700 | VelInput: 0.0611 ===
+[F:717] [Corners] BottomLeft X: -14.205200
+[F:717] [ResolveH] InputVel: 0.061149 | Dir: 1 | RayLen: 0.076149
+[F:717] [ResolveH] Ray 0 MISS. Origin: -12.779190
+[F:717] [Final] MovePos: -13.419150
+[F:718] === FRAME START | Pos: -13.419150, 30.280330 | VelInput: 0.0629 ===
+[F:718] [Corners] BottomLeft X: -14.144050
+[F:718] [ResolveH] InputVel: 0.062917 | Dir: 1 | RayLen: 0.077917
+[F:718] [ResolveH] Ray 0 MISS. Origin: -12.718040
+[F:718] [Final] MovePos: -13.356230
+[F:719] === FRAME START | Pos: -13.356230, 30.431460 | VelInput: 0.0646 ===
+[F:719] [Corners] BottomLeft X: -14.081130
+[F:719] [ResolveH] InputVel: 0.064611 | Dir: 1 | RayLen: 0.079611
+[F:719] [ResolveH] Ray 0 MISS. Origin: -12.655130
+[F:719] [Final] MovePos: -13.291620
+[F:720] === FRAME START | Pos: -13.291620, 30.575100 | VelInput: 0.0662 ===
+[F:720] [Corners] BottomLeft X: -14.016520
+[F:720] [ResolveH] InputVel: 0.066235 | Dir: 1 | RayLen: 0.081235
+[F:720] [ResolveH] Ray 0 MISS. Origin: -12.590520
+[F:720] [Final] MovePos: -13.225390
+[F:721] === FRAME START | Pos: -13.225390, 30.711250 | VelInput: 0.0678 ===
+[F:721] [Corners] BottomLeft X: -13.950280
+[F:721] [ResolveH] InputVel: 0.067792 | Dir: 1 | RayLen: 0.082792
+[F:721] [ResolveH] Ray 0 MISS. Origin: -12.524280
+[F:721] [Final] MovePos: -13.157600
+[F:722] === FRAME START | Pos: -13.157600, 30.839900 | VelInput: 0.0693 ===
+[F:722] [Corners] BottomLeft X: -13.882490
+[F:722] [ResolveH] InputVel: 0.069285 | Dir: 1 | RayLen: 0.084285
+[F:722] [ResolveH] Ray 0 MISS. Origin: -12.456490
+[F:722] [Final] MovePos: -13.088310
+[F:723] === FRAME START | Pos: -13.088310, 30.961070 | VelInput: 0.0707 ===
+[F:723] [Corners] BottomLeft X: -13.813210
+[F:723] [ResolveH] InputVel: 0.070715 | Dir: 1 | RayLen: 0.085715
+[F:723] [ResolveH] Ray 0 MISS. Origin: -12.387210
+[F:723] [Final] MovePos: -13.017600
+[F:724] === FRAME START | Pos: -13.017600, 31.074730 | VelInput: 0.0721 ===
+[F:724] [Corners] BottomLeft X: -13.742490
+[F:724] [ResolveH] InputVel: 0.072086 | Dir: 1 | RayLen: 0.087086
+[F:724] [ResolveH] Ray 0 MISS. Origin: -12.316490
+[F:724] [Final] MovePos: -12.945510
+[F:725] === FRAME START | Pos: -12.945510, 31.180910 | VelInput: 0.0734 ===
+[F:725] [Corners] BottomLeft X: -13.670410
+[F:725] [ResolveH] InputVel: 0.073400 | Dir: 1 | RayLen: 0.088400
+[F:725] [ResolveH] Ray 0 MISS. Origin: -12.244400
+[F:725] [Final] MovePos: -12.872110
+[F:726] === FRAME START | Pos: -12.872110, 31.279590 | VelInput: 0.0747 ===
+[F:726] [Corners] BottomLeft X: -13.597010
+[F:726] [ResolveH] InputVel: 0.074659 | Dir: 1 | RayLen: 0.089659
+[F:726] [ResolveH] Ray 0 MISS. Origin: -12.171010
+[F:726] [Final] MovePos: -12.797450
+[F:727] === FRAME START | Pos: -12.797450, 31.370770 | VelInput: 0.0759 ===
+[F:727] [Corners] BottomLeft X: -13.522350
+[F:727] [ResolveH] InputVel: 0.075867 | Dir: 1 | RayLen: 0.090867
+[F:727] [ResolveH] Ray 0 MISS. Origin: -12.096350
+[F:727] [Final] MovePos: -12.721590
+[F:728] === FRAME START | Pos: -12.721590, 31.454470 | VelInput: 0.0770 ===
+[F:728] [Corners] BottomLeft X: -13.446480
+[F:728] [ResolveH] InputVel: 0.077024 | Dir: 1 | RayLen: 0.092024
+[F:728] [ResolveH] Ray 0 MISS. Origin: -12.020480
+[F:728] [Final] MovePos: -12.644560
+[F:729] === FRAME START | Pos: -12.644560, 31.530670 | VelInput: 0.0781 ===
+[F:729] [Corners] BottomLeft X: -13.369460
+[F:729] [ResolveH] InputVel: 0.078133 | Dir: 1 | RayLen: 0.093133
+[F:729] [ResolveH] Ray 0 MISS. Origin: -11.943450
+[F:729] [Final] MovePos: -12.566430
+[F:730] === FRAME START | Pos: -12.566430, 31.599370 | VelInput: 0.0792 ===
+[F:730] [Corners] BottomLeft X: -13.291320
+[F:730] [ResolveH] InputVel: 0.079196 | Dir: 1 | RayLen: 0.094196
+[F:730] [ResolveH] Ray 0 MISS. Origin: -11.865320
+[F:730] [Final] MovePos: -12.487230
+[F:731] === FRAME START | Pos: -12.487230, 31.660590 | VelInput: 0.0802 ===
+[F:731] [Corners] BottomLeft X: -13.212130
+[F:731] [ResolveH] InputVel: 0.080215 | Dir: 1 | RayLen: 0.095215
+[F:731] [ResolveH] Ray 0 MISS. Origin: -11.786130
+[F:731] [Final] MovePos: -12.407020
+[F:732] === FRAME START | Pos: -12.407020, 31.714300 | VelInput: 0.0812 ===
+[F:732] [Corners] BottomLeft X: -13.131910
+[F:732] [ResolveH] InputVel: 0.081192 | Dir: 1 | RayLen: 0.096192
+[F:732] [ResolveH] Ray 0 MISS. Origin: -11.705910
+[F:732] [Final] MovePos: -12.325830
+[F:733] === FRAME START | Pos: -12.325830, 31.760530 | VelInput: 0.0821 ===
+[F:733] [Corners] BottomLeft X: -13.050720
+[F:733] [ResolveH] InputVel: 0.082128 | Dir: 1 | RayLen: 0.097128
+[F:733] [ResolveH] Ray 0 MISS. Origin: -11.624720
+[F:733] [Final] MovePos: -12.243700
+[F:734] === FRAME START | Pos: -12.243700, 31.799260 | VelInput: 0.0830 ===
+[F:734] [Corners] BottomLeft X: -12.968590
+[F:734] [ResolveH] InputVel: 0.083025 | Dir: 1 | RayLen: 0.098025
+[F:734] [ResolveH] Ray 0 MISS. Origin: -11.542590
+[F:734] [Final] MovePos: -12.160670
+[F:735] === FRAME START | Pos: -12.160670, 31.830500 | VelInput: 0.0839 ===
+[F:735] [Corners] BottomLeft X: -12.885570
+[F:735] [ResolveH] InputVel: 0.083885 | Dir: 1 | RayLen: 0.098885
+[F:735] [ResolveH] Ray 0 MISS. Origin: -11.459570
+[F:735] [Final] MovePos: -12.076790
+[F:736] === FRAME START | Pos: -12.076790, 31.854240 | VelInput: 0.0847 ===
+[F:736] [Corners] BottomLeft X: -12.801680
+[F:736] [ResolveH] InputVel: 0.084710 | Dir: 1 | RayLen: 0.099710
+[F:736] [ResolveH] Ray 0 MISS. Origin: -11.375680
+[F:736] [Final] MovePos: -11.992080
+[F:737] === FRAME START | Pos: -11.992080, 31.870490 | VelInput: 0.0855 ===
+[F:737] [Corners] BottomLeft X: -12.716970
+[F:737] [ResolveH] InputVel: 0.085500 | Dir: 1 | RayLen: 0.100500
+[F:737] [ResolveH] Ray 0 MISS. Origin: -11.290970
+[F:737] [Final] MovePos: -11.906580
+[F:738] === FRAME START | Pos: -11.906580, 31.879250 | VelInput: 0.0863 ===
+[F:738] [Corners] BottomLeft X: -12.631470
+[F:738] [ResolveH] InputVel: 0.086257 | Dir: 1 | RayLen: 0.101257
+[F:738] [ResolveH] Ray 0 MISS. Origin: -11.205470
+[F:738] [Final] MovePos: -11.820320
+[F:739] === FRAME START | Pos: -11.820320, 31.888010 | VelInput: 0.0870 ===
+[F:739] [Corners] BottomLeft X: -12.545220
+[F:739] [ResolveH] InputVel: 0.086983 | Dir: 1 | RayLen: 0.101983
+[F:739] [ResolveH] Ray 0 MISS. Origin: -11.119220
+[F:739] [Final] MovePos: -11.733340
+[F:740] === FRAME START | Pos: -11.733340, 31.894080 | VelInput: 0.0877 ===
+[F:740] [Corners] BottomLeft X: -12.458230
+[F:740] [ResolveH] InputVel: 0.087679 | Dir: 1 | RayLen: 0.102679
+[F:740] [ResolveH] Ray 0 MISS. Origin: -11.032230
+[F:740] [Final] MovePos: -11.645660
+[F:741] === FRAME START | Pos: -11.645660, 31.897450 | VelInput: 0.0883 ===
+[F:741] [Corners] BottomLeft X: -12.370560
+[F:741] [ResolveH] InputVel: 0.088346 | Dir: 1 | RayLen: 0.103346
+[F:741] [ResolveH] Ray 0 MISS. Origin: -10.944550
+[F:741] [Final] MovePos: -11.557310
+[F:742] === FRAME START | Pos: -11.557310, 31.898130 | VelInput: 0.0890 ===
+[F:742] [Corners] BottomLeft X: -12.282210
+[F:742] [ResolveH] InputVel: 0.088985 | Dir: 1 | RayLen: 0.103985
+[F:742] [ResolveH] Ray 0 MISS. Origin: -10.856210
+[F:742] [Final] MovePos: -11.468330
+[F:743] === FRAME START | Pos: -11.468330, 31.883140 | VelInput: 0.0896 ===
+[F:743] [Corners] BottomLeft X: -12.193220
+[F:743] [ResolveH] InputVel: 0.089598 | Dir: 1 | RayLen: 0.104598
+[F:743] [ResolveH] Ray 0 MISS. Origin: -10.767220
+[F:743] [Final] MovePos: -11.378730
+[F:744] === FRAME START | Pos: -11.378730, 31.853170 | VelInput: 0.0902 ===
+[F:744] [Corners] BottomLeft X: -12.103630
+[F:744] [ResolveH] InputVel: 0.090185 | Dir: 1 | RayLen: 0.105185
+[F:744] [ResolveH] Ray 0 MISS. Origin: -10.677620
+[F:744] [Final] MovePos: -11.288550
+[F:745] === FRAME START | Pos: -11.288550, 31.808210 | VelInput: 0.0907 ===
+[F:745] [Corners] BottomLeft X: -12.013440
+[F:745] [ResolveH] InputVel: 0.090748 | Dir: 1 | RayLen: 0.105748
+[F:745] [ResolveH] Ray 0 MISS. Origin: -10.587440
+[F:745] [Final] MovePos: -11.197800
+[F:746] === FRAME START | Pos: -11.197800, 31.748260 | VelInput: 0.0870 ===
+[F:746] [Corners] BottomLeft X: -11.922690
+[F:746] [ResolveH] InputVel: 0.086982 | Dir: 1 | RayLen: 0.101982
+[F:746] [ResolveH] Ray 0 MISS. Origin: -10.496690
+[F:746] [Final] MovePos: -11.110820
+[F:747] === FRAME START | Pos: -11.110820, 31.673320 | VelInput: 0.0834 ===
+[F:747] [Corners] BottomLeft X: -11.835710
+[F:747] [ResolveH] InputVel: 0.083372 | Dir: 1 | RayLen: 0.098372
+[F:747] [ResolveH] Ray 0 MISS. Origin: -10.409710
+[F:747] [Final] MovePos: -11.027440
+[F:748] === FRAME START | Pos: -11.027440, 31.583400 | VelInput: 0.0799 ===
+[F:748] [Corners] BottomLeft X: -11.752340
+[F:748] [ResolveH] InputVel: 0.079912 | Dir: 1 | RayLen: 0.094912
+[F:748] [ResolveH] Ray 0 MISS. Origin: -10.326340
+[F:748] [Final] MovePos: -10.947530
+[F:749] === FRAME START | Pos: -10.947530, 31.478490 | VelInput: 0.0766 ===
+[F:749] [Corners] BottomLeft X: -11.672430
+[F:749] [ResolveH] InputVel: 0.076596 | Dir: 1 | RayLen: 0.091596
+[F:749] [ResolveH] Ray 0 MISS. Origin: -10.246430
+[F:749] [Final] MovePos: -10.870940
+[F:750] === FRAME START | Pos: -10.870940, 31.358600 | VelInput: 0.0734 ===
+[F:750] [Corners] BottomLeft X: -11.595830
+[F:750] [ResolveH] InputVel: 0.073417 | Dir: 1 | RayLen: 0.088417
+[F:750] [ResolveH] Ray 0 MISS. Origin: -10.169830
+[F:750] [Final] MovePos: -10.797520
+[F:751] === FRAME START | Pos: -10.797520, 31.223710 | VelInput: 0.0704 ===
+[F:751] [Corners] BottomLeft X: -11.522410
+[F:751] [ResolveH] InputVel: 0.070371 | Dir: 1 | RayLen: 0.085371
+[F:751] [ResolveH] Ray 0 MISS. Origin: -10.096410
+[F:751] [Final] MovePos: -10.727150
+[F:752] === FRAME START | Pos: -10.727150, 31.073840 | VelInput: 0.0675 ===
+[F:752] [Corners] BottomLeft X: -11.452040
+[F:752] [ResolveH] InputVel: 0.067450 | Dir: 1 | RayLen: 0.082450
+[F:752] [ResolveH] Ray 0 MISS. Origin: -10.026040
+[F:752] [Final] MovePos: -10.659700
+[F:753] === FRAME START | Pos: -10.659700, 30.908990 | VelInput: 0.0647 ===
+[F:753] [Corners] BottomLeft X: -11.384590
+[F:753] [ResolveH] InputVel: 0.064651 | Dir: 1 | RayLen: 0.079651
+[F:753] [ResolveH] Ray 0 MISS. Origin: -9.958590
+[F:753] [Final] MovePos: -10.595050
+[F:754] === FRAME START | Pos: -10.595050, 30.729140 | VelInput: 0.0620 ===
+[F:754] [Corners] BottomLeft X: -11.319940
+[F:754] [ResolveH] InputVel: 0.061968 | Dir: 1 | RayLen: 0.076968
+[F:754] [ResolveH] Ray 0 MISS. Origin: -9.893940
+[F:754] [Final] MovePos: -10.533080
+[F:755] === FRAME START | Pos: -10.533080, 30.534310 | VelInput: 0.0594 ===
+[F:755] [Corners] BottomLeft X: -11.257970
+[F:755] [ResolveH] InputVel: 0.059396 | Dir: 1 | RayLen: 0.074396
+[F:755] [ResolveH] Ray 0 MISS. Origin: -9.831972
+[F:755] [Final] MovePos: -10.473680
+[F:756] === FRAME START | Pos: -10.473680, 30.324490 | VelInput: 0.0569 ===
+[F:756] [Corners] BottomLeft X: -11.198580
+[F:756] [ResolveH] InputVel: 0.056931 | Dir: 1 | RayLen: 0.071931
+[F:756] [ResolveH] Ray 0 MISS. Origin: -9.772575
+[F:756] [Final] MovePos: -10.416750
+[F:757] === FRAME START | Pos: -10.416750, 30.108690 | VelInput: 0.0546 ===
+[F:757] [Corners] BottomLeft X: -11.141650
+[F:757] [ResolveH] InputVel: 0.054569 | Dir: 1 | RayLen: 0.069569
+[F:757] [ResolveH] Ray 0 MISS. Origin: -9.715643
+[F:757] [Final] MovePos: -10.362180
+[F:758] === FRAME START | Pos: -10.362180, 29.892890 | VelInput: 0.0523 ===
+[F:758] [Corners] BottomLeft X: -11.087080
+[F:758] [ResolveH] InputVel: 0.052304 | Dir: 1 | RayLen: 0.067304
+[F:758] [ResolveH] Ray 0 MISS. Origin: -9.661076
+[F:758] [Final] MovePos: -10.309880
+[F:759] === FRAME START | Pos: -10.309880, 29.677090 | VelInput: 0.0501 ===
+[F:759] [Corners] BottomLeft X: -11.034770
+[F:759] [ResolveH] InputVel: 0.050133 | Dir: 1 | RayLen: 0.065133
+[F:759] [ResolveH] Ray 0 MISS. Origin: -9.608770
+[F:759] [Final] MovePos: -10.259740
+[F:760] === FRAME START | Pos: -10.259740, 29.461290 | VelInput: 0.0481 ===
+[F:760] [Corners] BottomLeft X: -10.984640
+[F:760] [ResolveH] InputVel: 0.048053 | Dir: 1 | RayLen: 0.063053
+[F:760] [ResolveH] Ray 0 MISS. Origin: -9.558638
+[F:760] [Final] MovePos: -10.211690
+[F:761] === FRAME START | Pos: -10.211690, 29.245490 | VelInput: 0.0461 ===
+[F:761] [Corners] BottomLeft X: -10.936590
+[F:761] [ResolveH] InputVel: 0.046059 | Dir: 1 | RayLen: 0.061059
+[F:761] [ResolveH] Ray 0 MISS. Origin: -9.510584
+[F:761] [Final] MovePos: -10.165630
+[F:762] === FRAME START | Pos: -10.165630, 29.029690 | VelInput: 0.0441 ===
+[F:762] [Corners] BottomLeft X: -10.890530
+[F:762] [ResolveH] InputVel: 0.044147 | Dir: 1 | RayLen: 0.059147
+[F:762] [ResolveH] Ray 0 MISS. Origin: -9.464525
+[F:762] [Final] MovePos: -10.121480
+[F:763] === FRAME START | Pos: -10.121480, 28.813890 | VelInput: 0.0423 ===
+[F:763] [Corners] BottomLeft X: -10.846380
+[F:763] [ResolveH] InputVel: 0.042315 | Dir: 1 | RayLen: 0.057315
+[F:763] [ResolveH] Ray 0 MISS. Origin: -9.420378
+[F:763] [Final] MovePos: -10.079170
+[F:764] === FRAME START | Pos: -10.079170, 28.598090 | VelInput: 0.0406 ===
+[F:764] [Corners] BottomLeft X: -10.804070
+[F:764] [ResolveH] InputVel: 0.040559 | Dir: 1 | RayLen: 0.055559
+[F:764] [ResolveH] Ray 0 MISS. Origin: -9.378063
+[F:764] [Final] MovePos: -10.038610
+[F:765] === FRAME START | Pos: -10.038610, 28.382300 | VelInput: 0.0389 ===
+[F:765] [Corners] BottomLeft X: -10.763510
+[F:765] [ResolveH] InputVel: 0.038876 | Dir: 1 | RayLen: 0.053876
+[F:765] [ResolveH] Ray 0 MISS. Origin: -9.337503
+[F:765] [Final] MovePos: -9.999735
+[F:766] === FRAME START | Pos: -9.999735, 28.166500 | VelInput: 0.0373 ===
+[F:766] [Corners] BottomLeft X: -10.724630
+[F:766] [ResolveH] InputVel: 0.037263 | Dir: 1 | RayLen: 0.052263
+[F:766] [ResolveH] Ray 0 MISS. Origin: -9.298628
+[F:766] [Final] MovePos: -9.962472
+[F:767] === FRAME START | Pos: -9.962472, 27.950700 | VelInput: 0.0357 ===
+[F:767] [Corners] BottomLeft X: -10.687370
+[F:767] [ResolveH] InputVel: 0.035716 | Dir: 1 | RayLen: 0.050716
+[F:767] [ResolveH] Ray 0 MISS. Origin: -9.261366
+[F:767] [Final] MovePos: -9.926756
+[F:768] === FRAME START | Pos: -9.926756, 27.734900 | VelInput: 0.0342 ===
+[F:768] [Corners] BottomLeft X: -10.651650
+[F:768] [ResolveH] InputVel: 0.034234 | Dir: 1 | RayLen: 0.049234
+[F:768] [ResolveH] Ray 0 MISS. Origin: -9.225649
+[F:768] [Final] MovePos: -9.892522
+[F:769] === FRAME START | Pos: -9.892522, 27.519100 | VelInput: 0.0328 ===
+[F:769] [Corners] BottomLeft X: -10.617420
+[F:769] [ResolveH] InputVel: 0.032813 | Dir: 1 | RayLen: 0.047813
+[F:769] [ResolveH] Ray 0 MISS. Origin: -9.191416
+[F:769] [Final] MovePos: -9.859709
+[F:770] === FRAME START | Pos: -9.859709, 27.303300 | VelInput: 0.0315 ===
+[F:770] [Corners] BottomLeft X: -10.584600
+[F:770] [ResolveH] InputVel: 0.031451 | Dir: 1 | RayLen: 0.046451
+[F:770] [ResolveH] Ray 0 MISS. Origin: -9.158602
+[F:770] [Final] MovePos: -9.828258
+[F:771] === FRAME START | Pos: -9.828258, 27.087500 | VelInput: 0.0301 ===
+[F:771] [Corners] BottomLeft X: -10.553150
+[F:771] [ResolveH] InputVel: 0.030146 | Dir: 1 | RayLen: 0.045146
+[F:771] [ResolveH] Ray 0 MISS. Origin: -9.127151
+[F:771] [Final] MovePos: -9.798111
+[F:772] === FRAME START | Pos: -9.798111, 26.871700 | VelInput: 0.0289 ===
+[F:772] [Corners] BottomLeft X: -10.523010
+[F:772] [ResolveH] InputVel: 0.028895 | Dir: 1 | RayLen: 0.043895
+[F:772] [ResolveH] Ray 0 MISS. Origin: -9.097004
+[F:772] [Final] MovePos: -9.769216
+[F:773] === FRAME START | Pos: -9.769216, 26.655900 | VelInput: 0.0277 ===
+[F:773] [Corners] BottomLeft X: -10.494110
+[F:773] [ResolveH] InputVel: 0.027696 | Dir: 1 | RayLen: 0.042696
+[F:773] [ResolveH] Ray 0 MISS. Origin: -9.068110
+[F:773] [Final] MovePos: -9.741520
+[F:774] === FRAME START | Pos: -9.741520, 26.440100 | VelInput: 0.0265 ===
+[F:774] [Corners] BottomLeft X: -10.466420
+[F:774] [ResolveH] InputVel: 0.026547 | Dir: 1 | RayLen: 0.041547
+[F:774] [ResolveH] Ray 0 MISS. Origin: -9.040413
+[F:774] [Final] MovePos: -9.714973
+[F:775] === FRAME START | Pos: -9.714973, 26.224300 | VelInput: 0.0254 ===
+[F:775] [Corners] BottomLeft X: -10.439870
+[F:775] [ResolveH] InputVel: 0.025445 | Dir: 1 | RayLen: 0.040445
+[F:775] [ResolveH] Ray 0 MISS. Origin: -9.013866
+[F:775] [Final] MovePos: -9.689528
+[F:776] === FRAME START | Pos: -9.689528, 26.008500 | VelInput: 0.0244 ===
+[F:776] [Corners] BottomLeft X: -10.414420
+[F:776] [ResolveH] InputVel: 0.024389 | Dir: 1 | RayLen: 0.039389
+[F:776] [ResolveH] Ray 0 MISS. Origin: -8.988422
+[F:776] [Final] MovePos: -9.665139
+[F:777] === FRAME START | Pos: -9.665139, 25.792700 | VelInput: 0.0234 ===
+[F:777] [Corners] BottomLeft X: -10.390040
+[F:777] [ResolveH] InputVel: 0.023377 | Dir: 1 | RayLen: 0.038377
+[F:777] [ResolveH] Ray 0 MISS. Origin: -8.964033
+[F:777] [Final] MovePos: -9.641763
+[F:778] === FRAME START | Pos: -9.641763, 25.576900 | VelInput: 0.0224 ===
+[F:778] [Corners] BottomLeft X: -10.366660
+[F:778] [ResolveH] InputVel: 0.022407 | Dir: 1 | RayLen: 0.037407
+[F:778] [ResolveH] Ray 0 MISS. Origin: -8.940657
+[F:778] [Final] MovePos: -9.619356
+[F:779] === FRAME START | Pos: -9.619356, 25.375490 | VelInput: 0.0187 ===
+[F:779] [Platform] Raw Move: -0.166000
+[F:779] [Guard] CLEAR. Cast Origin: -9.631250 Size: 1.4260 Dist: 0.1810
+[F:779] [Post-Plat] RB Pos: -9.785356 | Bounds Center: -9.797251
+[F:779] [Corners] BottomLeft X: -10.510250
+[F:779] [ResolveH] InputVel: 0.018687 | Dir: 1 | RayLen: 0.033687
+[F:779] [ResolveH] Ray 0 MISS. Origin: -9.084249
+[F:779] [Final] MovePos: -9.766668
+[F:780] === FRAME START | Pos: -9.766668, 25.375490 | VelInput: 0.0156 ===
+[F:780] [Platform] Raw Move: -0.166000
+[F:780] [Guard] CLEAR. Cast Origin: -9.778563 Size: 1.4260 Dist: 0.1810
+[F:780] [Post-Plat] RB Pos: -9.932668 | Bounds Center: -9.944563
+[F:780] [Corners] BottomLeft X: -10.657560
+[F:780] [ResolveH] InputVel: 0.015585 | Dir: 1 | RayLen: 0.030585
+[F:780] [ResolveH] Ray 0 MISS. Origin: -9.231562
+[F:780] [Final] MovePos: -9.917083
+[F:781] === FRAME START | Pos: -9.917083, 25.375490 | VelInput: 0.0130 ===
+[F:781] [Platform] Raw Move: -0.166000
+[F:781] [Guard] CLEAR. Cast Origin: -9.928978 Size: 1.4260 Dist: 0.1810
+[F:781] [Post-Plat] RB Pos: -10.083080 | Bounds Center: -10.094980
+[F:781] [Corners] BottomLeft X: -10.807980
+[F:781] [ResolveH] InputVel: 0.012998 | Dir: 1 | RayLen: 0.030000
+[F:781] [ResolveH] Ray 0 MISS. Origin: -9.381975
+[F:781] [Final] MovePos: -10.070080
+[F:782] === FRAME START | Pos: -10.070080, 25.375490 | VelInput: 0.0108 ===
+[F:782] [Platform] Raw Move: -0.166000
+[F:782] [Guard] CLEAR. Cast Origin: -10.081980 Size: 1.4260 Dist: 0.1810
+[F:782] [Post-Plat] RB Pos: -10.236080 | Bounds Center: -10.247980
+[F:782] [Corners] BottomLeft X: -10.960980
+[F:782] [ResolveH] InputVel: 0.010840 | Dir: 1 | RayLen: 0.030000
+[F:782] [ResolveH] Ray 0 MISS. Origin: -9.534977
+[F:782] [Final] MovePos: -10.225240
+[F:783] === FRAME START | Pos: -10.225240, 25.375490 | VelInput: 0.0090 ===
+[F:783] [Platform] Raw Move: -0.166000
+[F:783] [Guard] CLEAR. Cast Origin: -10.237140 Size: 1.4260 Dist: 0.1810
+[F:783] [Post-Plat] RB Pos: -10.391240 | Bounds Center: -10.403140
+[F:783] [Corners] BottomLeft X: -11.116140
+[F:783] [ResolveH] InputVel: 0.009041 | Dir: 1 | RayLen: 0.030000
+[F:783] [ResolveH] Ray 0 MISS. Origin: -9.690136
+[F:783] [Final] MovePos: -10.382200
+[F:784] === FRAME START | Pos: -10.382200, 25.375490 | VelInput: 0.0075 ===
+[F:784] [Platform] Raw Move: -0.166000
+[F:784] [Guard] CLEAR. Cast Origin: -10.394100 Size: 1.4260 Dist: 0.1810
+[F:784] [Post-Plat] RB Pos: -10.548200 | Bounds Center: -10.560100
+[F:784] [Corners] BottomLeft X: -11.273100
+[F:784] [ResolveH] InputVel: 0.007540 | Dir: 1 | RayLen: 0.030000
+[F:784] [ResolveH] Ray 0 MISS. Origin: -9.847095
+[F:784] [Final] MovePos: -10.540660
+[F:785] === FRAME START | Pos: -10.540660, 25.375490 | VelInput: 0.0063 ===
+[F:785] [Platform] Raw Move: -0.166000
+[F:785] [Guard] CLEAR. Cast Origin: -10.552560 Size: 1.4260 Dist: 0.1810
+[F:785] [Post-Plat] RB Pos: -10.706660 | Bounds Center: -10.718560
+[F:785] [Corners] BottomLeft X: -11.431560
+[F:785] [ResolveH] InputVel: 0.006288 | Dir: 1 | RayLen: 0.030000
+[F:785] [ResolveH] Ray 0 MISS. Origin: -10.005550
+[F:785] [Final] MovePos: -10.700370
+[F:786] === FRAME START | Pos: -10.700370, 25.375490 | VelInput: 0.0052 ===
+[F:786] [Platform] Raw Move: -0.166000
+[F:786] [Guard] CLEAR. Cast Origin: -10.712270 Size: 1.4260 Dist: 0.1810
+[F:786] [Post-Plat] RB Pos: -10.866370 | Bounds Center: -10.878270
+[F:786] [Corners] BottomLeft X: -11.591270
+[F:786] [ResolveH] InputVel: 0.005245 | Dir: 1 | RayLen: 0.030000
+[F:786] [ResolveH] Ray 0 MISS. Origin: -10.165270
+[F:786] [Final] MovePos: -10.861130
+[F:787] === FRAME START | Pos: -10.861130, 25.375490 | VelInput: 0.0044 ===
+[F:787] [Platform] Raw Move: -0.166000
+[F:787] [Guard] CLEAR. Cast Origin: -10.873020 Size: 1.4260 Dist: 0.1810
+[F:787] [Post-Plat] RB Pos: -11.027130 | Bounds Center: -11.039020
+[F:787] [Corners] BottomLeft X: -11.752020
+[F:787] [ResolveH] InputVel: 0.004374 | Dir: 1 | RayLen: 0.030000
+[F:787] [ResolveH] Ray 0 MISS. Origin: -10.326020
+[F:787] [Final] MovePos: -11.022750
+[F:788] === FRAME START | Pos: -11.022750, 25.375490 | VelInput: 0.0036 ===
+[F:788] [Platform] Raw Move: -0.166000
+[F:788] [Guard] CLEAR. Cast Origin: -11.034650 Size: 1.4260 Dist: 0.1810
+[F:788] [Post-Plat] RB Pos: -11.188750 | Bounds Center: -11.200650
+[F:788] [Corners] BottomLeft X: -11.913650
+[F:788] [ResolveH] InputVel: 0.003648 | Dir: 1 | RayLen: 0.030000
+[F:788] [ResolveH] Ray 0 MISS. Origin: -10.487650
+[F:788] [Final] MovePos: -11.185110
+[F:789] === FRAME START | Pos: -11.185110, 25.375490 | VelInput: 0.0030 ===
+[F:789] [Platform] Raw Move: -0.166000
+[F:789] [Guard] CLEAR. Cast Origin: -11.197000 Size: 1.4260 Dist: 0.1810
+[F:789] [Post-Plat] RB Pos: -11.351100 | Bounds Center: -11.363000
+[F:789] [Corners] BottomLeft X: -12.076000
+[F:789] [ResolveH] InputVel: 0.003042 | Dir: 1 | RayLen: 0.030000
+[F:789] [ResolveH] Ray 0 MISS. Origin: -10.650000
+[F:789] [Final] MovePos: -11.348060
+[F:790] === FRAME START | Pos: -11.348060, 25.375490 | VelInput: 0.0025 ===
+[F:790] [Platform] Raw Move: -0.166000
+[F:790] [Guard] CLEAR. Cast Origin: -11.359960 Size: 1.4260 Dist: 0.1810
+[F:790] [Post-Plat] RB Pos: -11.514060 | Bounds Center: -11.525960
+[F:790] [Corners] BottomLeft X: -12.238960
+[F:790] [ResolveH] InputVel: 0.002537 | Dir: 1 | RayLen: 0.030000
+[F:790] [ResolveH] Ray 0 MISS. Origin: -10.812960
+[F:790] [Final] MovePos: -11.511520
+[F:791] === FRAME START | Pos: -11.511520, 25.375490 | VelInput: 0.0021 ===
+[F:791] [Platform] Raw Move: -0.166000
+[F:791] [Guard] CLEAR. Cast Origin: -11.523420 Size: 1.4260 Dist: 0.1810
+[F:791] [Post-Plat] RB Pos: -11.677520 | Bounds Center: -11.689420
+[F:791] [Corners] BottomLeft X: -12.402420
+[F:791] [ResolveH] InputVel: 0.002116 | Dir: 1 | RayLen: 0.030000
+[F:791] [ResolveH] Ray 0 MISS. Origin: -10.976420
+[F:791] [Final] MovePos: -11.675410
+[F:792] === FRAME START | Pos: -11.675410, 25.375490 | VelInput: 0.0018 ===
+[F:792] [Platform] Raw Move: -0.166000
+[F:792] [Guard] CLEAR. Cast Origin: -11.687300 Size: 1.4260 Dist: 0.1810
+[F:792] [Post-Plat] RB Pos: -11.841410 | Bounds Center: -11.853300
+[F:792] [Corners] BottomLeft X: -12.566300
+[F:792] [ResolveH] InputVel: 0.001765 | Dir: 1 | RayLen: 0.030000
+[F:792] [ResolveH] Ray 0 MISS. Origin: -11.140300
+[F:792] [Final] MovePos: -11.839640
+[F:793] === FRAME START | Pos: -11.839640, 25.375490 | VelInput: 0.0015 ===
+[F:793] [Platform] Raw Move: -0.166000
+[F:793] [Guard] CLEAR. Cast Origin: -11.851540 Size: 1.4260 Dist: 0.1810
+[F:793] [Post-Plat] RB Pos: -12.005640 | Bounds Center: -12.017540
+[F:793] [Corners] BottomLeft X: -12.730540
+[F:793] [ResolveH] InputVel: 0.001472 | Dir: 1 | RayLen: 0.030000
+[F:793] [ResolveH] Ray 0 MISS. Origin: -11.304530
+[F:793] [Final] MovePos: -12.004170
+[F:794] === FRAME START | Pos: -12.004170, 25.375490 | VelInput: 0.0012 ===
+[F:794] [Platform] Raw Move: -0.166000
+[F:794] [Guard] CLEAR. Cast Origin: -12.016060 Size: 1.4260 Dist: 0.1810
+[F:794] [Post-Plat] RB Pos: -12.170170 | Bounds Center: -12.182060
+[F:794] [Corners] BottomLeft X: -12.895070
+[F:794] [ResolveH] InputVel: 0.001228 | Dir: 1 | RayLen: 0.030000
+[F:794] [ResolveH] Ray 0 MISS. Origin: -11.469060
+[F:794] [Final] MovePos: -12.168940
+[F:795] === FRAME START | Pos: -12.168940, 25.375490 | VelInput: 0.0010 ===
+[F:795] [Platform] Raw Move: -0.166000
+[F:795] [Guard] CLEAR. Cast Origin: -12.180840 Size: 1.4260 Dist: 0.1810
+[F:795] [Post-Plat] RB Pos: -12.334940 | Bounds Center: -12.346840
+[F:795] [Corners] BottomLeft X: -13.059840
+[F:795] [ResolveH] InputVel: 0.001024 | Dir: 1 | RayLen: 0.030000
+[F:795] [ResolveH] Ray 0 MISS. Origin: -11.633830
+[F:795] [Final] MovePos: -12.333920
+[F:796] === FRAME START | Pos: -12.333920, 25.375490 | VelInput: 0.0009 ===
+[F:796] [Platform] Raw Move: -0.166000
+[F:796] [Guard] CLEAR. Cast Origin: -12.345810 Size: 1.4260 Dist: 0.1810
+[F:796] [Post-Plat] RB Pos: -12.499920 | Bounds Center: -12.511810
+[F:796] [Corners] BottomLeft X: -13.224810
+[F:796] [ResolveH] InputVel: 0.000854 | Dir: 1 | RayLen: 0.030000
+[F:796] [ResolveH] Ray 0 MISS. Origin: -11.798810
+[F:796] [Final] MovePos: -12.499060
+[F:797] === FRAME START | Pos: -12.499060, 25.375490 | VelInput: 0.0007 ===
+[F:797] [Platform] Raw Move: -0.166000
+[F:797] [Guard] CLEAR. Cast Origin: -12.510960 Size: 1.4260 Dist: 0.1810
+[F:797] [Post-Plat] RB Pos: -12.665060 | Bounds Center: -12.676960
+[F:797] [Corners] BottomLeft X: -13.389960
+[F:797] [ResolveH] InputVel: 0.000712 | Dir: 1 | RayLen: 0.030000
+[F:797] [ResolveH] Ray 0 MISS. Origin: -11.963950
+[F:797] [Final] MovePos: -12.664350
+[F:798] === FRAME START | Pos: -12.664350, 25.375490 | VelInput: 0.0006 ===
+[F:798] [Platform] Raw Move: -0.166000
+[F:798] [Guard] CLEAR. Cast Origin: -12.676240 Size: 1.4260 Dist: 0.1810
+[F:798] [Post-Plat] RB Pos: -12.830350 | Bounds Center: -12.842240
+[F:798] [Corners] BottomLeft X: -13.555240
+[F:798] [ResolveH] InputVel: 0.000594 | Dir: 1 | RayLen: 0.030000
+[F:798] [ResolveH] Ray 0 MISS. Origin: -12.129240
+[F:798] [Final] MovePos: -12.829750
+[F:799] === FRAME START | Pos: -12.829750, 25.375490 | VelInput: 0.0005 ===
+[F:799] [Platform] Raw Move: -0.166000
+[F:799] [Guard] CLEAR. Cast Origin: -12.841650 Size: 1.4260 Dist: 0.1810
+[F:799] [Post-Plat] RB Pos: -12.995750 | Bounds Center: -13.007650
+[F:799] [Corners] BottomLeft X: -13.720650
+[F:799] [ResolveH] InputVel: 0.000495 | Dir: 1 | RayLen: 0.030000
+[F:799] [ResolveH] Ray 0 MISS. Origin: -12.294650
+[F:799] [Final] MovePos: -12.995260
+[F:800] === FRAME START | Pos: -12.995260, 25.375490 | VelInput: 0.0004 ===
+[F:800] [Platform] Raw Move: -0.166000
+[F:800] [Guard] CLEAR. Cast Origin: -13.007150 Size: 1.4260 Dist: 0.1810
+[F:800] [Post-Plat] RB Pos: -13.161260 | Bounds Center: -13.173150
+[F:800] [Corners] BottomLeft X: -13.886150
+[F:800] [ResolveH] InputVel: 0.000413 | Dir: 1 | RayLen: 0.030000
+[F:800] [ResolveH] Ray 0 MISS. Origin: -12.460150
+[F:800] [Final] MovePos: -13.160850
+[F:801] === FRAME START | Pos: -13.160850, 25.375490 | VelInput: 0.0003 ===
+[F:801] [Platform] Raw Move: -0.166000
+[F:801] [Guard] CLEAR. Cast Origin: -13.172740 Size: 1.4260 Dist: 0.1810
+[F:801] [Post-Plat] RB Pos: -13.326850 | Bounds Center: -13.338740
+[F:801] [Corners] BottomLeft X: -14.051740
+[F:801] [ResolveH] InputVel: 0.000345 | Dir: 1 | RayLen: 0.030000
+[F:801] [ResolveH] Ray 0 MISS. Origin: -12.625740
+[F:801] [Final] MovePos: -13.326500
+[F:802] === FRAME START | Pos: -13.326500, 25.375490 | VelInput: 0.0003 ===
+[F:802] [Platform] Raw Move: -0.166000
+[F:802] [Guard] CLEAR. Cast Origin: -13.338400 Size: 1.4260 Dist: 0.1810
+[F:802] [Post-Plat] RB Pos: -13.492500 | Bounds Center: -13.504390
+[F:802] [Corners] BottomLeft X: -14.217400
+[F:802] [ResolveH] InputVel: 0.000287 | Dir: 1 | RayLen: 0.030000
+[F:802] [ResolveH] Ray 0 MISS. Origin: -12.791390
+[F:802] [Final] MovePos: -13.492210
+[F:803] === FRAME START | Pos: -13.492210, 25.375490 | VelInput: 0.0002 ===
+[F:803] [Platform] Raw Move: -0.166000
+[F:803] [Guard] CLEAR. Cast Origin: -13.504110 Size: 1.4260 Dist: 0.1810
+[F:803] [Post-Plat] RB Pos: -13.658210 | Bounds Center: -13.670110
+[F:803] [Corners] BottomLeft X: -14.383110
+[F:803] [ResolveH] InputVel: 0.000240 | Dir: 1 | RayLen: 0.030000
+[F:803] [ResolveH] Ray 0 MISS. Origin: -12.957110
+[F:803] [Final] MovePos: -13.657970
+[F:804] === FRAME START | Pos: -13.657970, 25.375490 | VelInput: 0.0002 ===
+[F:804] [Platform] Raw Move: -0.166000
+[F:804] [Guard] CLEAR. Cast Origin: -13.669870 Size: 1.4260 Dist: 0.1810
+[F:804] [Post-Plat] RB Pos: -13.823970 | Bounds Center: -13.835870
+[F:804] [Corners] BottomLeft X: -14.548870
+[F:804] [ResolveH] InputVel: 0.000200 | Dir: 1 | RayLen: 0.030000
+[F:804] [ResolveH] Ray 0 MISS. Origin: -13.122870
+[F:804] [Final] MovePos: -13.823770
+[F:805] === FRAME START | Pos: -13.823770, 25.375490 | VelInput: 0.0002 ===
+[F:805] [Platform] Raw Move: -0.166000
+[F:805] [Guard] CLEAR. Cast Origin: -13.835670 Size: 1.4260 Dist: 0.1810
+[F:805] [Post-Plat] RB Pos: -13.989770 | Bounds Center: -14.001670
+[F:805] [Corners] BottomLeft X: -14.714670
+[F:805] [ResolveH] InputVel: 0.000167 | Dir: 1 | RayLen: 0.030000
+[F:805] [ResolveH] Ray 0 MISS. Origin: -13.288670
+[F:805] [Final] MovePos: -13.989600
+[F:806] === FRAME START | Pos: -13.989600, 25.375490 | VelInput: 0.0001 ===
+[F:806] [Platform] Raw Move: -0.166000
+[F:806] [Guard] CLEAR. Cast Origin: -14.001500 Size: 1.4260 Dist: 0.1810
+[F:806] [Post-Plat] RB Pos: -14.155600 | Bounds Center: -14.167500
+[F:806] [Corners] BottomLeft X: -14.880500
+[F:806] [ResolveH] InputVel: 0.000139 | Dir: 1 | RayLen: 0.030000
+[F:806] [ResolveH] Ray 0 MISS. Origin: -13.454500
+[F:806] [Final] MovePos: -14.155470
+[F:807] === FRAME START | Pos: -14.155470, 25.375490 | VelInput: 0.0001 ===
+[F:807] [Platform] Raw Move: -0.166000
+[F:807] [Guard] HIT WALL! Dist: 0.114639 | Normal: (1.00, 0.00)
+[F:807] [Guard] Clamped Move To: -0.098639
+[F:807] [Post-Plat] RB Pos: -14.321460 | Bounds Center: -14.333360
+[F:807] [Corners] BottomLeft X: -15.046360
+[F:807] [ResolveH] InputVel: 0.000116 | Dir: 1 | RayLen: 0.030000
+[F:807] [ResolveH] Ray 0 MISS. Origin: -13.620360
+[F:807] [Final] MovePos: -14.321350
+[F:807] !!! CRITICAL FAILURE: OVERLAPPED WALL !!!
+[F:807] Overlapped Collider: Tilemap

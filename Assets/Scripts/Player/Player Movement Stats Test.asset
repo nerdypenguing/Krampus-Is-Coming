@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cef23fca5dbca074cbc4f0e8dc20b44b, type: 3}
+  m_Name: Player Movement Stats Test
+  m_EditorClassIdentifier: 
+  MoveThreshold: 0.25
+  MaxWalkSpeed: 12.5
+  GroundAcceleration: 5
+  GroundDeceleration: 20
+  AirAcceleration: 5
+  AirDeceleration: 5
+  WallJumpMoveAcceleration: 5
+  WallJumpMoveDeceleration: 5
+  MaxRunSpeed: 20
+  InheritPlatformMomentum: 1
+  PlatformMomentumRetentionTime: 0.15
+  PlatformHorizontalMomentumMultiplier: 1
+  PlatformVerticalMomentumMultiplier: 0.4
+  MaxVerticalBoost: 7
+  VerticalLaunchMultiplierOnLaunchExit: 1
+  DashDirectionMatchesSlopeDirection: 1
+  CanJumpOnMaxSlopes: 1
+  JumpFollowSlopesWhenHeadTouching: 1
+  DashFollowSlopesWhenHeadTouching: 1
+  MaxSlopeAngle: 70
+  SlideSpeed: 30
+  SpeedForRunOff: 15
+  MinAngleDeltaForRunOff: 30
+  MaxAngleDeltaForRunOff: 60
+  LandingGraceTime: 0.08
+  MaxSlopeCurveAccumulation: 30
+  SlopeCurveDecayRate: 90
+  MatchVisualsToSlope: 1
+  SlopeAveragedNormalsRayLength: 1
+  VisualRaycastWidth: 1.5
+  SlopeRotationSpeed: 20
+  MaxVisualRotationAngle: 45
+  OnlyVaultWhenRunning: 1
+  VaultMinHeight: 0.25
+  StepMaxHeight: 1.15
+  StepDetectionRayWidth: 0.1
+  GroundLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  EnableCornerCorrection: 1
+  CornerCorrectionWidth: 0.4
+  HorizontalCornerCorrectionHeight: 0.6
+  HorizontalPushDownMaximum: 0.4
+  JumpHeight: 6.5
+  JumpHeightCompensationFactor: 1.025
+  TimeTillJumpApex: 0.35
+  GravityOnReleaseMultiplier: 2
+  MaxFallSpeed: 26
+  NumberOfAirJumpsAllowed: 1
+  ResetJumpsOnWallSlide: 1
+  ResetAirJumpsOnMaxSlopeLand: 0
+  TimeForUpwardsCancel: 0.027
+  ApexThreshold: 0.97
+  ApexHangTime: 0.075
+  JumpBufferTime: 0.125
+  JumpCoyoteTime: 0.125
+  CanWallSlideFacingAwayFromWall: 0
+  WallSlideSpeed: 5
+  WallSlideDecelerationSpeed: 50
+  MinAngleForWallSlide: 85
+  MaxAngleForWallSlide: 95
+  WallJumpDirection: {x: -20, y: 6.5}
+  WallJumpCoyoteTime: 0.125
+  WallJumpInputBufferDistance: 0.45
+  WallJumpGravityOnReleaseMultiplier: 1
+  DashFreezeTime: 0.05
+  DashCoyoteTime: 0.125
+  DashGravityOnReleaseMultiplier: 1
+  DashTimeForUpwardsCancel: 0.027
+  DebugTrackJumpHeight: 0
+  DebugShowIsGrounded: 0
+  DebugShowHeadRays: 0
+  DebugShowCornerCorrectionRays: 0
+  DebugShowWallHit: 0
+  DebugShowWallJumpBufferBox: 0
+  DebugShowDescendSlopeRay: 0
+  DebugShowSlopeNormal: 0
+  DebugShowDashAngle: 0
+  ExtraRayDebugDistance: 1
+  ShowWalkJumpArc: 0
+  ShowRunJumpArc: 0
+  StopOnCollision: 1
+  DrawRight: 1
+  ArcResolution: 20
+  VisualizationSteps: 90
+  CancelDashWhenYouHitCeiling: 0
+  DashTime: 0.13
+  DashSpeed: 42
+  TimeBtwDashesOnGround: 0.225
+  ResetDashOnWallSlide: 1
+  NumberOfDashes: 1
+  DashBufferTime: 0.125
+  DashUpwardAngleTolerance: 17.5
+  DashDownwardAngleTolerance: 17.5
+  DashHorizontalAngleTolerance: 22.5
